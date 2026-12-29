@@ -7,19 +7,20 @@
     <meta name="theme-color" content="#f2f4f7" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)">
     <title>钱浩 / Qian Hao · qianhao.ai</title>
-    <meta name="description" content="钱浩的个人站：在上海，把 AI 做成手边的原生工具。体验 Dota2.ai、千浩翻译、拼好运、求职聚合的交互式 A2UI 视图，以及开源工具与 AI DevFlow Weekly 周刊。">
+    <meta name="description" content="钱浩的个人站：在上海，把 AI 做成手边的原生工具。体验 Dota2.ai、千浩翻译、拼好运、求职聚合的交互式 A2UI 视图，学习如何从零训练中文 GPT，浏览开源工具和 AI DevFlow Weekly 周刊。">
     <meta property="og:title" content="钱浩 / Qian Hao · qianhao.ai">
-    <meta property="og:description" content="在上海，把 AI 做成手边的原生工具：Dota2.ai、千浩翻译、拼好运、开源小工具与 AI DevFlow Weekly 周刊。">
+    <meta property="og:description" content="在上海，把 AI 做成手边的原生工具：Dota2.ai、千浩翻译、拼好运、12 周中文 GPT 学习计划、开源小工具与 AI DevFlow Weekly 周刊。">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:url" content="https://qianhao.ai/">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://qianhao.ai/">
     <link rel="alternate" type="text/markdown" href="index.md" title="给 AI 读的 Markdown 版">
-    <link rel="stylesheet" href="styles.css?v=a9f1b61e7010f18c8bad388ed262b2625480c21d65ffc8bbd222db67af820e7a">
+    <link rel="stylesheet" href="styles.css?v=9a83bac1f20604b064928c1367656bc0784d1e8e2de5977de4eb6b870d0d18d4">
   </head>
   <body id="top">
     <a class="skip-link" href="#main">跳到正文</a>
+    <a class="skip-link ai-skip" href="#ai-weeks">跳到学习路线</a>
 
     <header class="site-head">
       <div class="wrap head-in">
@@ -36,6 +37,7 @@
         </a>
         <nav class="site-nav" aria-label="主导航">
           <a href="#workbench">工作台</a>
+          <a href="#ai-plan">AI 学习</a>
           <a href="#works">作品</a>
           <a href="#tools">开源</a>
           <a href="#writing">写作</a>
@@ -538,6 +540,22 @@ Spectre · Core · 12/15/9 · loss
         </div>
       </section>
 
+      <section class="sec wrap ai-entry" aria-labelledby="ai-entry-title">
+        <a href="#ai-plan">
+          <div>
+            <p class="ai-kicker">AI 学习计划 <span>12 周 · Python / PyTorch</span></p>
+            <h2 id="ai-entry-title">从零训练中文 GPT</h2>
+            <p>先手算一次概率更新，再写一个能续写中文的小模型。</p>
+            <strong>进入课程 <span aria-hidden="true">→</span></strong>
+          </div>
+          <div class="ai-sample" aria-hidden="true">
+            <div class="ai-prompt"><span>小猫</span><span>喜欢</span><span>吃</span><i>→</i><strong>？</strong></div>
+            <div class="ai-bars"><div class="ai-bar"><span>鱼</span><div><i style="width:73.26%"></i></div><b>73.26%</b></div>
+            <div class="ai-bar"><span>鸡肉</span><div><i style="width:24.02%"></i></div><b>24.02%</b></div></div>
+          </div>
+        </a>
+      </section>
+
       <section id="writing" class="sec writing-band" aria-labelledby="writing-title">
         <div class="wrap">
           <div class="sec-head">
@@ -593,6 +611,2113 @@ Spectre · Core · 12/15/9 · loss
           </ul>
         </div>
       </section>
+
+      <!-- AI 学习计划 · 各页通过片段链接直接访问 -->
+      <article id="ai-plan" class="ai-page ai-home wrap" aria-label="AI 学习计划" tabindex="-1">
+      <div class="ai-hero">
+        <div class="ai-cover">
+          <p class="ai-kicker">AI 学习计划 <span>12 周 · 每周 6 小时</span></p>
+          <h1>从零训练<br>中文 <em>GPT</em></h1>
+          <p class="ai-lead">GPT 这类大语言模型是用大量文本训练的神经网络。给它一段前文，它就能预测下一个词元（next token）。从手算一次概率更新开始，用 Python 和 PyTorch 写出一个能续写中文的小模型。</p>
+          <div class="ai-actions"><a class="ai-cta" href="#ai-lesson-01">开始第一课 <span aria-hidden="true">→</span></a><a class="ai-link" href="#ai-weeks">查看 12 周计划 <span aria-hidden="true">↓</span></a></div>
+          <p class="ai-extras"><a href="#ai-guide">先读入门讲义</a><span>·</span><a href="#ai-labs">运行实验</a><span>·</span><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></p>
+        </div>
+        <div class="ai-demo" role="region" aria-label="下一个词元的三个实验">
+      <div class="ai-options ai-experiments" role="radiogroup" aria-label="选择演示"><label><input class="sr-radio" type="radio" name="ai-experiments" value="1" checked><span><i>01</i> 预测</span></label><label><input class="sr-radio" type="radio" name="ai-experiments" value="2"><span><i>02</i> 训练</span></label><label><input class="sr-radio" type="radio" name="ai-experiments" value="3"><span><i>03</i> 生成</span></label></div>
+      <div class="ai-states" aria-live="polite"><div class="ai-state"><p class="ai-prompt-label">换一个主语，看看下一个词元的概率。</p><div class="ai-options ai-subject" role="radiogroup" aria-label="选择主语"><label><input class="sr-radio" type="radio" name="ai-subject" value="1" checked><span>小猫</span></label><label><input class="sr-radio" type="radio" name="ai-subject" value="2"><span>熊猫</span></label><label><input class="sr-radio" type="radio" name="ai-subject" value="3"><span>小兔</span></label></div>
+      <div class="ai-states" aria-live="polite"><div class="ai-state"><div class="ai-prompt"><span>小猫</span><span>喜欢</span><span>吃</span><i aria-hidden="true">→</i><strong>？</strong></div><div class="ai-bars"><div class="ai-bar"><span>鱼</span><div aria-hidden="true"><i style="width:73.26%"></i></div><b>73.26%</b></div><div class="ai-bar"><span>鸡肉</span><div aria-hidden="true"><i style="width:24.02%"></i></div><b>24.02%</b></div><div class="ai-bar"><span>其余</span><div aria-hidden="true"><i style="width:2.72%"></i></div><b>2.72%</b></div></div></div>
+      <div class="ai-state"><div class="ai-prompt"><span>熊猫</span><span>喜欢</span><span>吃</span><i aria-hidden="true">→</i><strong>？</strong></div><div class="ai-bars"><div class="ai-bar"><span>竹子</span><div aria-hidden="true"><i style="width:73.47%"></i></div><b>73.47%</b></div><div class="ai-bar"><span>竹笋</span><div aria-hidden="true"><i style="width:23.98%"></i></div><b>23.98%</b></div><div class="ai-bar"><span>其余</span><div aria-hidden="true"><i style="width:2.54%"></i></div><b>2.54%</b></div></div></div>
+      <div class="ai-state"><div class="ai-prompt"><span>小兔</span><span>喜欢</span><span>吃</span><i aria-hidden="true">→</i><strong>？</strong></div><div class="ai-bars"><div class="ai-bar"><span>胡萝卜</span><div aria-hidden="true"><i style="width:73.71%"></i></div><b>73.71%</b></div><div class="ai-bar"><span>青菜</span><div aria-hidden="true"><i style="width:24.39%"></i></div><b>24.39%</b></div><div class="ai-bar"><span>其余</span><div aria-hidden="true"><i style="width:1.90%"></i></div><b>1.90%</b></div></div></div></div><p class="ai-observe">训练 100 步后，模型给 13 个候选分别打分，再用 Softmax 转成概率。这里合并显示其余 11 项。</p></div>
+      <div class="ai-state"><p class="ai-prompt-label">切换训练步数，观察「小猫喜欢吃」之后的预测。</p><div class="ai-options ai-steps" role="radiogroup" aria-label="选择已更新的步数"><label><input class="sr-radio" type="radio" name="ai-steps" value="1" checked><span>0 步</span></label><label><input class="sr-radio" type="radio" name="ai-steps" value="2"><span>1 步</span></label><label><input class="sr-radio" type="radio" name="ai-steps" value="3"><span>20 步</span></label><label><input class="sr-radio" type="radio" name="ai-steps" value="4"><span>50 步</span></label><label><input class="sr-radio" type="radio" name="ai-steps" value="5"><span>100 步</span></label></div>
+      <div class="ai-states" aria-live="polite"><div class="ai-state"><div class="ai-measures"><p>平均损失 <strong>2.546</strong></p><p>接「鱼」的概率 <strong>9.32%</strong></p></div>
+      <svg class="ai-loss" viewBox="0 0 400 86" role="img" aria-label="平均损失曲线，从第 0 步的 2.546 降至第 100 步的 0.126，标出第 0 步">
+      <path d="M4 5H396M4 42H396M4 80H396" stroke="var(--line-strong)" stroke-dasharray="3 4" fill="none"/>
+      <polyline id="ai-loss-line" points="4.0,8.3 7.9,18.0 11.8,26.5 15.8,32.7 19.7,37.2 23.6,42.2 27.5,46.6 31.4,50.5 35.4,53.6 39.3,56.5 43.2,59.0 47.1,61.0 51.0,62.7 55.0,64.2 58.9,65.3 62.8,66.2 66.7,67.1 70.6,67.9 74.6,68.6 78.5,69.4 82.4,70.2 86.3,70.6 90.2,70.9 94.2,71.1 98.1,71.9 102.0,72.3 105.9,72.7 109.8,73.4 113.8,73.5 117.7,73.9 121.6,74.2 125.5,74.4 129.4,74.7 133.4,74.8 137.3,75.0 141.2,75.1 145.1,75.3 149.0,75.4 153.0,75.5 156.9,75.6 160.8,75.7 164.7,75.8 168.6,75.8 172.6,75.9 176.5,76.0 180.4,76.0 184.3,76.1 188.2,76.1 192.2,76.1 196.1,76.2 200.0,76.2 203.9,76.2 207.8,76.2 211.8,76.2 215.7,76.3 219.6,76.3 223.5,76.3 227.4,76.3 231.4,76.3 235.3,76.3 239.2,76.3 243.1,76.3 247.0,76.4 251.0,76.4 254.9,76.4 258.8,76.4 262.7,76.4 266.6,76.4 270.6,76.4 274.5,76.4 278.4,76.4 282.3,76.4 286.2,76.4 290.2,76.4 294.1,76.4 298.0,76.4 301.9,76.4 305.8,76.4 309.8,76.4 313.7,76.4 317.6,76.4 321.5,76.4 325.4,76.4 329.4,76.4 333.3,76.4 337.2,76.4 341.1,76.4 345.0,76.5 349.0,76.5 352.9,76.5 356.8,76.5 360.7,76.5 364.6,76.5 368.6,76.5 372.5,76.5 376.4,76.5 380.3,76.5 384.2,76.5 388.2,76.5 392.1,76.5 396.0,76.5" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linejoin="round"/>
+      <path d="M4.0 4V81" stroke="var(--accent)" stroke-dasharray="4 3"/>
+      <circle cx="4.0" cy="8.3" r="4" fill="var(--accent)"/></svg>
+      <div class="ai-axis"><span>0 步</span><span>平均损失</span><span>100 步</span></div></div>
+      <div class="ai-state"><div class="ai-measures"><p>平均损失 <strong>2.202</strong></p><p>接「鱼」的概率 <strong>11.43%</strong></p></div>
+      <svg class="ai-loss" viewBox="0 0 400 86" role="img" aria-label="平均损失曲线，从第 0 步的 2.546 降至第 100 步的 0.126，标出第 1 步">
+      <path d="M4 5H396M4 42H396M4 80H396" stroke="var(--line-strong)" stroke-dasharray="3 4" fill="none"/>
+      <use href="#ai-loss-line"/>
+      <path d="M7.9 4V81" stroke="var(--accent)" stroke-dasharray="4 3"/>
+      <circle cx="7.9" cy="18.0" r="4" fill="var(--accent)"/></svg>
+      <div class="ai-axis"><span>0 步</span><span>平均损失</span><span>100 步</span></div></div>
+      <div class="ai-state"><div class="ai-measures"><p>平均损失 <strong>0.348</strong></p><p>接「鱼」的概率 <strong>30.52%</strong></p></div>
+      <svg class="ai-loss" viewBox="0 0 400 86" role="img" aria-label="平均损失曲线，从第 0 步的 2.546 降至第 100 步的 0.126，标出第 20 步">
+      <path d="M4 5H396M4 42H396M4 80H396" stroke="var(--line-strong)" stroke-dasharray="3 4" fill="none"/>
+      <use href="#ai-loss-line"/>
+      <path d="M82.4 4V81" stroke="var(--accent)" stroke-dasharray="4 3"/>
+      <circle cx="82.4" cy="70.2" r="4" fill="var(--accent)"/></svg>
+      <div class="ai-axis"><span>0 步</span><span>平均损失</span><span>100 步</span></div></div>
+      <div class="ai-state"><div class="ai-measures"><p>平均损失 <strong>0.136</strong></p><p>接「鱼」的概率 <strong>70.16%</strong></p></div>
+      <svg class="ai-loss" viewBox="0 0 400 86" role="img" aria-label="平均损失曲线，从第 0 步的 2.546 降至第 100 步的 0.126，标出第 50 步">
+      <path d="M4 5H396M4 42H396M4 80H396" stroke="var(--line-strong)" stroke-dasharray="3 4" fill="none"/>
+      <use href="#ai-loss-line"/>
+      <path d="M200.0 4V81" stroke="var(--accent)" stroke-dasharray="4 3"/>
+      <circle cx="200.0" cy="76.2" r="4" fill="var(--accent)"/></svg>
+      <div class="ai-axis"><span>0 步</span><span>平均损失</span><span>100 步</span></div></div>
+      <div class="ai-state"><div class="ai-measures"><p>平均损失 <strong>0.126</strong></p><p>接「鱼」的概率 <strong>73.26%</strong></p></div>
+      <svg class="ai-loss" viewBox="0 0 400 86" role="img" aria-label="平均损失曲线，从第 0 步的 2.546 降至第 100 步的 0.126，标出第 100 步">
+      <path d="M4 5H396M4 42H396M4 80H396" stroke="var(--line-strong)" stroke-dasharray="3 4" fill="none"/>
+      <use href="#ai-loss-line"/>
+      <path d="M396.0 4V81" stroke="var(--accent)" stroke-dasharray="4 3"/>
+      <circle cx="396.0" cy="76.5" r="4" fill="var(--accent)"/></svg>
+      <div class="ai-axis"><span>0 步</span><span>平均损失</span><span>100 步</span></div></div></div><p class="ai-observe">四句里有三句接「鱼」。模型用真实的下一个词元计算损失，再沿梯度调整参数。曲线取全部 60 个预测位置的平均损失。</p></div>
+      <div class="ai-state"><p class="ai-prompt-label">从「小猫」开始，每次选概率最高的词元。</p><div class="ai-options ai-decode" role="radiogroup" aria-label="选择生成的步数"><label><input class="sr-radio" type="radio" name="ai-decode" value="1" checked><span>第 1 步</span></label><label><input class="sr-radio" type="radio" name="ai-decode" value="2"><span>第 2 步</span></label><label><input class="sr-radio" type="radio" name="ai-decode" value="3"><span>第 3 步</span></label><label><input class="sr-radio" type="radio" name="ai-decode" value="4"><span>第 4 步</span></label><label><input class="sr-radio" type="radio" name="ai-decode" value="5"><span>第 5 步</span></label></div>
+      <div class="ai-states" aria-live="polite"><div class="ai-state"><div class="ai-prompt"><span>小猫</span><i aria-hidden="true">→</i><strong>喜欢</strong></div><div class="ai-bars"><div class="ai-bar"><span>最高</span><div aria-hidden="true"><i style="width:99.14%"></i></div><b>99.14%</b></div></div>
+      <p class="ai-generated"><span>输出</span><strong>小猫喜欢</strong></p><p class="ai-observe">接回前文，再预测一次。</p></div>
+      <div class="ai-state"><div class="ai-prompt"><span>小猫</span><span>喜欢</span><i aria-hidden="true">→</i><strong>吃</strong></div><div class="ai-bars"><div class="ai-bar"><span>最高</span><div aria-hidden="true"><i style="width:99.19%"></i></div><b>99.19%</b></div></div>
+      <p class="ai-generated"><span>输出</span><strong>小猫喜欢吃</strong></p><p class="ai-observe">接回前文，再预测一次。</p></div>
+      <div class="ai-state"><div class="ai-prompt"><span>小猫</span><span>喜欢</span><span>吃</span><i aria-hidden="true">→</i><strong>鱼</strong></div><div class="ai-bars"><div class="ai-bar"><span>最高</span><div aria-hidden="true"><i style="width:73.26%"></i></div><b>73.26%</b></div></div>
+      <p class="ai-generated"><span>输出</span><strong>小猫喜欢吃鱼</strong></p><p class="ai-observe">接回前文，再预测一次。</p></div>
+      <div class="ai-state"><div class="ai-prompt"><span>小猫</span><span>喜欢</span><span>吃</span><span>鱼</span><i aria-hidden="true">→</i><strong>。</strong></div><div class="ai-bars"><div class="ai-bar"><span>最高</span><div aria-hidden="true"><i style="width:98.70%"></i></div><b>98.70%</b></div></div>
+      <p class="ai-generated"><span>输出</span><strong>小猫喜欢吃鱼。</strong></p><p class="ai-observe">接回前文，再预测一次。</p></div>
+      <div class="ai-state"><div class="ai-prompt"><span>小猫</span><span>喜欢</span><span>吃</span><span>鱼</span><span>。</span><i aria-hidden="true">→</i><strong>结束</strong></div><div class="ai-bars"><div class="ai-bar"><span>最高</span><div aria-hidden="true"><i style="width:98.96%"></i></div><b>98.96%</b></div></div>
+      <p class="ai-generated"><span>输出</span><strong>小猫喜欢吃鱼。</strong></p><p class="ai-observe">读到结束标记，停止生成。</p></div></div><p class="ai-observe">生成过程中权重保持不变，每一步都用更新后的前文计算概率。</p></div></div>
+      <div class="ai-demo-foot"><span>实测回放 · 760 个参数 · 12 条短句</span><a href="#ai-labs">复现实验 <span aria-hidden="true">→</span></a></div>
+      </div>
+      </div>
+      <section class="ai-map" id="ai-weeks" aria-labelledby="ai-weeks-title">
+        <div class="ai-line"><h2 id="ai-weeks-title">12 周学习路线</h2><p>每周两节短课、两节实践，另有 0–2 小时选修。</p></div>
+        <div class="ai-phases">
+      <section class="ai-phase"><p>阶段 01 <span>第 1–4 周</span></p><h3>文字、概率与神经网络</h3><ol start="1">
+      <li><a href="#ai-week-01"><span>01</span>模型究竟在学什么<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-02"><span>02</span>损失如何改变一个参数<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-03"><span>03</span>一次输入一批句子<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗<i aria-hidden="true">↗</i></a></li>
+      </ol></section>
+      <section class="ai-phase"><p>阶段 02 <span>第 5–7 周</span></p><h3>手写 Transformer</h3><ol start="5">
+      <li><a href="#ai-week-05"><span>05</span>注意力如何读前文<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT<i aria-hidden="true">↗</i></a></li>
+      </ol></section>
+      <section class="ai-phase"><p>阶段 03 <span>第 8–12 周</span></p><h3>中文预训练与评估</h3><ol start="8">
+      <li><a href="#ai-week-08"><span>08</span>准备没有泄漏的语料<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-09"><span>09</span>第一次真实文本预训练<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-10"><span>10</span>训练中断后能继续吗<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-11"><span>11</span>区分训练改进与解码变化<i aria-hidden="true">↗</i></a></li>
+      <li><a href="#ai-week-12"><span>12</span>独立复现和交付<i aria-hidden="true">↗</i></a></li>
+      </ol></section>
+      </div>
+        <div class="ai-small-nav"><a href="#ai-start">学习说明与推荐课程</a><a href="#ai-progress">每周进度表</a><a href="#ai-project">结课交付清单</a></div>
+      </section>
+      <section class="ai-resources" id="ai-library" aria-labelledby="ai-library-title">
+        <div class="ai-line"><h2 id="ai-library-title">讲义与练习</h2><a class="ai-link" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/llm-guide.pdf">阅读 12 页 PDF ↗</a></div><div class="ai-shelf">
+      <a href="#ai-lesson-01"><strong>第一课 · 手算一次更新 <span aria-hidden="true">→</span></strong><span>从 50% 到 64.57%，45 分钟推演与 15 分钟自测。</span></a>
+      <a href="#ai-guide"><strong>从零理解大语言模型 <span aria-hidden="true">→</span></strong><span>分词、注意力、预训练与对话助手，附 20 个术语。</span></a>
+      <a href="#ai-papers"><strong>16 篇核心论文 <span aria-hidden="true">→</span></strong><span>按主题查找原文、要读的图、视频时间和自测题。</span></a>
+      <a href="#ai-glossary"><strong>40 组关键词自测 <span aria-hidden="true">→</span></strong><span>按周次复习中英文术语，独立作答后展开答案。</span></a>
+      <a href="#ai-labs"><strong>动手跑实验 <span aria-hidden="true">→</span></strong><span>五个 Python 脚本，重做预测、训练与生成。</span></a>
+      <a href="#ai-notes"><strong>实验记录模板 <span aria-hidden="true">→</span></strong><span>从假设、基线到最终报告，把结论和证据放在一起。</span></a>
+      </div>
+        <div class="ai-kit"><div><h3>离线学习包</h3><p>完整周计划、Markdown 讲义、5 个脚本与空白记录表。PDF 单独下载。</p></div>
+        <div class="ai-actions"><a class="ai-cta" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载 ZIP ↓</a><a class="ai-link" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/llm-guide.pdf">讲义 PDF ↗</a></div></div>
+      </section>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-01" tabindex="-1" aria-label="模型究竟在学什么">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 01 周 <span>文字、概率与神经网络</span></p><h1>模型究竟在学什么</h1><p>必修 6 小时 · 4 次学习</p><div class="ai-actions"><a class="ai-cta" href="#ai-lesson-01">开始第一课 →</a><a class="ai-link" href="#ai-labs">准备实验环境</a></div></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>完成<a href="#ai-lesson-01">第一课</a>的 45 分钟推演，留 15 分钟做三道自测并复述一次更新。今天先到这里就可以。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>看 C5 的语言模型与采样选段，读<a href="https://zh.d2l.ai/chapter_recurrent-neural-networks/language-model.html">语言模型</a>。只拿十条冰块句，分别统计“慢”和“慢慢”之后出现的字。每条有两个“慢”，先写分母。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>用字典重写计数程序。把三组语料比例 8/2、5/5、2/8 分别交给<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/lesson01.py">两参数模型</a>和<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">两层 GPT</a>。对比同一个位置的概率与全句平均损失。读论文 <a href="#ai-paper-01">01</a> 图 1。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>看 3Blue1Brown 的 GPT 片段，画出“编号 → 向量 → 上下文 → 分数 → 概率”。运行<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">颜色实验</a>，区分见过的句子、新组合和新句式。用最后 20 分钟写第一份实验记录。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>能独立为“冰块慢慢融化。”写出 6 组相邻标签，讲清为什么“融”的概率约为八成时，重复贪心续写仍可能次次都选“融”。留下三组配比的预测和观察。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>用 5 个新例句构造一个“只看最后一字会误判”的反例，并注明哪些判断需要更长的前文。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-start">← 学习说明</a><a href="#ai-week-02">第 2 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><strong aria-current="page"><span>01</span>模型究竟在学什么</strong></a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-02" tabindex="-1" aria-label="损失如何改变一个参数">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 02 周 <span>文字、概率与神经网络</span></p><h1>损失如何改变一个参数</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>看 <a href="https://www.youtube.com/watch?v=uJryes5Vk1o">吴恩达的梯度下降</a>和<a href="https://www.youtube.com/watch?v=hCP1vGoCdYU">计算图</a>。从 <code>a=2w, L=a²</code> 手算链式法则。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>读 <a href="https://zh.d2l.ai/chapter_linear-classification/softmax-regression.html">Softmax 回归</a>。从单句损失 <code>−ln p(正确字)</code> 推导“概率减标签”，再对十句话求平均。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>自己实现稳定 Softmax、平均交叉熵、更新函数。用 <code>[1000,1000]</code> 检查数值稳定性。将两个分数同时加常数，检验预测是否变化。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>用中心差分 <code>[L(z+h)−L(z−h)]/(2h)</code> 和 PyTorch 自动微分复核手算梯度。试用双精度和 <code>h=1e-5</code>。从两候选推广到三候选。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>提交三个梯度值的对照，包括手算、差分和自动微分。在本周小例子中最大绝对误差目标为 <code>1e-6</code> 以内。能解释求梯度和更新权重分别做了什么。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>选看 <a href="https://www.youtube.com/watch?v=VMj-3S1tku0">Karpathy · micrograd</a>，为加法和乘法写极小的反向传播。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-01">← 第 1 周</a><a href="#ai-week-03">第 3 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><strong aria-current="page"><span>02</span>损失如何改变一个参数</strong></a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-03" tabindex="-1" aria-label="一次输入一批句子">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 03 周 <span>文字、概率与神经网络</span></p><h1>一次输入一批句子</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>补矩阵乘法、广播和索引。记住 B 是批量、T 是位置数、V 是词表大小、C 是向量宽度。看 C1 的向量化和 C5 的嵌入。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>给十句冰块语料建字表，手写编码、解码和输入标签错位，验证 <code>decode(encode(text)) == text</code>。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>写一个可训练二元模型。用 <code>nn.Embedding(V,V)</code> 查出每个字之后的候选分数。自己完成清梯度、前向、交叉熵、反传和更新。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>先在后继唯一的小样本上过拟合，再切到十句语料。比较“慢”这一行学到的分布与第 1 周的一字计数结果。跟练 <a href="https://www.youtube.com/watch?v=PaCmpygFfXo">Karpathy · makemore</a> 的相关片段。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>画出 <code>[B,T] → [B,T,V] → [B×T,V]</code>。解释为什么两个“慢”前的上下文不同，二元模型却只能使用同一行分数。提交一个能重复运行的训练脚本。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>更改批量大小，使用相同的已训练词元数比较结果，区分 epoch、batch 和 step。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-02">← 第 2 周</a><a href="#ai-week-04">第 4 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><strong aria-current="page"><span>03</span>一次输入一批句子</strong></a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-04" tabindex="-1" aria-label="多读几个字能改善预测吗">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 04 周 <span>文字、概率与神经网络</span></p><h1>多读几个字能改善预测吗</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>看 C1 的非线性激活和 <a href="https://www.youtube.com/watch?v=TCH_1BHY58I">Karpathy · MLP</a>。画出查表、拼接、隐藏层与输出层。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>复用颜色实验的 96 条训练句、32 条留出句。比较末尾 1 字、6 字、完整前文。先标出哪个窗口看得见颜色。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>把 k 个字符的嵌入拼成 <code>[B,k×C]</code>，接线性层、激活函数、输出线性层。预测“是”之后的颜色。遇到未见过的计数键时用训练集的颜色频率回退。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>对照计数基线和 MLP，记录参数量、训练命中数、留出命中数与错例。窗口越大，第一层参数也可能越多，分析时标明这个差异。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>提交一张按窗口比较的表。能说清输入不含线索、模型尚未学会、测试句式变化这三种失败原因。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>保持窗口大小，把隐藏层宽度减半，观察参数量和错误类型。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-03">← 第 3 周</a><a href="#ai-week-05">第 5 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><strong aria-current="page"><span>04</span>多读几个字能改善预测吗</strong></a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-05" tabindex="-1" aria-label="注意力如何读前文">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 05 周 <span>手写仅解码器的 Transformer</span></p><h1>注意力如何读前文</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>看 3Blue1Brown 注意力及 C5 自注意力。读论文 <a href="#ai-paper-04">04</a> 图 2 和第 3.2 节。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>取三个位置 <code>[1,0]、[0,1]、[1,1]</code>，先令 Q、K、V 都等于这三行。算第二行点积、除以 √2、遮住第三列、做 Softmax、加权汇总。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>用张量运算独立写单头因果注意力。核对缩放维度和 Softmax 轴，关闭随机失活，与框架实现对照。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>只改后缀，比较所有前缀输出。再去掉掩码确认测试能发现泄漏。把这两个用例保存下来。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>可见位置权重和近似 1，未来位置权重为 0。去掉掩码后故意构造的泄漏测试会失败。能解释注意力里的 Softmax 和输出层的 Softmax 各自在哪个维度求和。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>看论文 <a href="#ai-paper-10">10</a> 的分块图，区分算术量与显存读写量。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-04">← 第 4 周</a><a href="#ai-week-06">第 6 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><strong aria-current="page"><span>05</span>注意力如何读前文</strong></a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-06" tabindex="-1" aria-label="把注意力组成一个完整模型">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 06 周 <span>手写仅解码器的 Transformer</span></p><h1>把注意力组成一个完整模型</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>看 C5 多头注意力与 <a href="https://www.youtube.com/watch?v=kCc8FmEb1nY&amp;t=4919s">Karpathy 手写 GPT</a>。标注 <code>[B,T,C] → [B,H,T,C/H]</code> 再拼回的过程。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>用纸笔算嵌入、QKV、输出投影、前馈层与归一化的参数量。读论文 <a href="#ai-paper-05">05</a> 图 1，对照论文 <a href="#ai-paper-06">06</a> 的双向可见范围。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>实现词元与位置嵌入、两层 Pre-LN Block、残差连接、最终归一化和词表投影。首版使用 2 层、4 头、宽度 32。为输入过长和头数不能整除宽度写测试。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>用十条冰块句做一次前向和反向传播。断言输出是 <code>[10,17,17]</code>，每头宽度 8。再换一组 T 与 V 不相等的输入，避免两个 17 恰好掩盖轴写反的问题。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>用 <code>B=2,T=9,V=17</code> 得到 <code>[2,9,17]</code>，梯度有限，因果性测试仍通过。参数量与自己的逐层计算一致。沿用参考脚本全部配置时才以 27,121 为核对值。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>选择一个残差连接做消融，比较相同种子下前几步的损失与梯度范数。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-05">← 第 5 周</a><a href="#ai-week-07">第 7 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><strong aria-current="page"><span>06</span>把注意力组成一个完整模型</strong></a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-07" tabindex="-1" aria-label="从空文件训练会续写的 GPT">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 07 周 <span>手写仅解码器的 Transformer</span></p><h1>从空文件训练会续写的 GPT</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>看 C2 中的 Adam 和小批量训练，读论文 <a href="#ai-paper-03">03</a> 算法 1。明确本项目采用 AdamW，记录学习率与权重衰减。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>写生成循环。输入已知前文，每次取末位置分数、选字并接回前文。处理上下文截断和停止条件。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>把自写模型、优化器和生成函数接起来。先在十句上跑 200 步，保留 0、1、20、200 步的概率、损失和同一提示的输出。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>用新初始化在 96 条颜色句上训练，分别测 32 条未见组合与调整语序后的 32 条。与<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">参考实验</a>比较。保存字表、配置和权重，在新进程加载一次。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>从训练命令到独立加载生成的流程跑通。交付一段逐字输出、两种测试的命中数及至少一处失败分析。第 1 周跑过参考脚本，这一周要能自己写出关键路径。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>改变种子重复两次，区分对随机初始化敏感的结果和相对稳定的现象。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-06">← 第 6 周</a><a href="#ai-week-08">第 8 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><strong aria-current="page"><span>07</span>从空文件训练会续写的 GPT</strong></a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-08" tabindex="-1" aria-label="准备没有泄漏的语料">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 08 周 <span>用真实中文语料训练、评估与交付</span></p><h1>准备没有泄漏的语料</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>读论文 <a href="#ai-paper-09">09</a> 的数据部分，选一份自己有权使用、可按文档或章节分开的中文文本。提前剔除个人敏感信息。语料尚未选好时，可以先用十几篇自写短文跑通流程。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>写数据清单，注明来源、使用范围、版本、清洗规则和篇数。先去重，再以完整文档为单位大致按 80% / 10% / 10% 分为训练、验证、测试。篇数少时确保三组非空。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>只用训练集建字符表。设未知字符和结束符，先用验证集检查未知字率。按各自集合切窗口，避免跨集合复用段落。读论文 <a href="#ai-paper-02">02</a> 的 BPE 思路。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>测试已知字符往返、未知字符映射、文档边界、无重复文档和固定划分可复现。保存五个固定提示，留作后续比较。测试集暂时只检查划分完整性。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>提供可重建的语料清单、划分脚本、字表和各组计数。能画出“先切重叠窗口再随机分组”会造成什么泄漏。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>用 <a href="https://www.youtube.com/watch?v=zduSFxRajkE&amp;t=1430s">Karpathy 分词器课</a> 手做两次 BPE 合并，分析序列长度和词表大小的取舍。主项目保留字符级字表。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-07">← 第 7 周</a><a href="#ai-week-09">第 9 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><strong aria-current="page"><span>08</span>准备没有泄漏的语料</strong></a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-09" tabindex="-1" aria-label="第一次真实文本预训练">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 09 周 <span>用真实中文语料训练、评估与交付</span></p><h1>第一次真实文本预训练</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>写带加一平滑的 bigram 计数基线。确保比较时用同一字表、同一验证文本、相同计分位置。先在一个固定小批次上尝试过拟合。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>从随机权重重新开始做 100 步试跑。起点可用 2 层、4 头、宽度 64、上下文 64、批量 16、学习率 <code>3e-4</code>。记录设备、参数量、速度、内存。若运行太慢，先减批量或宽度并重新测量。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>用实测速率决定本次预算。固定一个能在实践时段跑完的词元数，记录初始化、100 步和若干后续检查点的训练损失、验证损失、累计有效词元、耗时和相同提示的生成样例。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>按有效目标位置加权计算平均负对数似然，防止重叠窗口重复计分。与基线比较，分别保存最近权重和验证最优权重。读论文 <a href="#ai-paper-08">08</a> 的模型规模与数据预算部分。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>交付一张训练与验证曲线、一张同口径基线对比表、一次可重放的生成。可以解释“只收集了多少文本”和“训练中累计处理了多少词元”的差别。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>检查批次构造与模型计算的耗时占比，决定是否有必要调大模型。可对照 <a href="https://github.com/stanford-cs336/assignment1-basics">Stanford CS336 作业 1</a> 的训练部分。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-08">← 第 8 周</a><a href="#ai-week-10">第 10 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><strong aria-current="page"><span>09</span>第一次真实文本预训练</strong></a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-10" tabindex="-1" aria-label="训练中断后能继续吗">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 10 周 <span>用真实中文语料训练、评估与交付</span></p><h1>训练中断后能继续吗</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>读 <a href="https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html">PyTorch 检查点教程</a>。分别列出“用于生成”和“精确恢复训练”需要的状态。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>保存权重、配置、字表、优化器、步数、随机数状态、数据采样进度和学习率调度器状态（如有）。确定权重与哪一版语料匹配。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>在 CPU 上对照连续训练 100 步与训练 50 步后重启再跑 50 步。先核对第 51 步输入和损失，再检查末步参数。若数字不一致，按输入、随机性、优化器顺序排查。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>加入有限值检查、梯度范数和学习率日志。演练如何从最后一次有效保存恢复。一旦出现非有限值，先查数据、掩码和学习率，再考虑裁剪。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>从新进程恢复，说明误差容许范围，并提供两条运行轨迹的比较。提交一份不依赖当前交互环境的恢复命令。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>读论文 <a href="#ai-paper-10">10</a> 和 <a href="#ai-paper-11">11</a>，区分显存读写、总参数、每个词元激活参数这三类成本。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-09">← 第 9 周</a><a href="#ai-week-11">第 11 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><strong aria-current="page"><span>10</span>训练中断后能继续吗</strong></a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-11" tabindex="-1" aria-label="区分训练改进与解码变化">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 11 周 <span>用真实中文语料训练、评估与交付</span></p><h1>区分训练改进与解码变化</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>预先写下假设。只改学习率，例如 <code>3e-4</code> 对 <code>1e-3</code>。用相同起始权重、样本顺序、有效词元预算和评分程序。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>检查两组前几步和日志是否可比。若预算不足，同时缩短两组的训练长度。比较困惑度时保持分词、文本和计分口径一致。参阅<a href="https://huggingface.co/docs/transformers/perplexity">困惑度说明</a>。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>完成对照，按验证结果选配置。若结果接近，注明单次实验的局限。测试集继续留出。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>冻结同一份权重，用五个固定提示比较贪心、温度 0.7 和 1.0 的采样。固定采样种子，记录重复、断句、复述和跑题。读论文 <a href="#ai-paper-07">07</a> 图 2.1，区分改提示与改权重。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>写两条独立结论。哪项训练改变影响验证损失？相同权重下哪项解码改变影响输出？分开呈现证据。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>用另一个初始化种子复测最关键的对照，报告结果是否一致。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-10">← 第 10 周</a><a href="#ai-week-12">第 12 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><strong aria-current="page"><span>11</span>区分训练改进与解码变化</strong></a>
+      <a href="#ai-week-12"><span>12</span>独立复现和交付</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-week-12" tabindex="-1" aria-label="独立复现和交付">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 12 周 <span>用真实中文语料训练、评估与交付</span></p><h1>独立复现和交付</h1><p>必修 6 小时 · 4 次学习</p></header>
+            <div class="ai-prose">
+      <ol class="ai-tasks">
+      <li><div><strong>短课 01</strong><span>60 分钟</span></div><p>锁定配置、字表、权重及评分脚本。按同一协议，在未用来选择配置的测试集上对照计数基线和最终 GPT。保留失败样例。</p></li>
+      <li><div><strong>短课 02</strong><span>60 分钟</span></div><p>在新进程从磁盘加载自己的模型。检查短提示、超长提示、未知字、结束符。用一条固定提示重现贪心结果。</p></li>
+      <li><div><strong>实践 03</strong><span>120 分钟</span></div><p>整理数据来源说明、依赖版本、参数量、训练与生成命令、检查点、测试损失、五组样例和两处失败分析。完成<a href="#ai-notes">实验报告</a>。</p></li>
+      <li><div><strong>实践 04</strong><span>120 分钟</span></div><p>从干净目录照说明跑一个短训练和一次正式权重加载。合上代码画出从文本到梯度的全过程，读论文 <a href="#ai-paper-13">13</a> 图 2，解释续写模型如何进一步学会遵循指令。</p></li>
+      </ol>
+      <div class="ai-check"><h2>本周验收</h2><p>把项目交给另一个进程，它可以只靠目录中的说明、配置和权重生成文字。能解释结果的适用范围。即便没有胜过基线，也能提供公平比较和下一步可验证假设。</p></div>
+      <div class="ai-extra"><h2>加练 <small>选做</small></h2><p>按问题再选一条延伸路线。论文 <a href="#ai-paper-12">12</a>、<a href="#ai-paper-14">14</a> 关注高效微调与偏好学习，论文 <a href="#ai-paper-15">15</a>、<a href="#ai-paper-16">16</a> 用于比较提示策略与奖励训练。先保留一份原始预训练模型作对照。</p></div>
+      <p class="ai-record"><a href="#ai-progress">查看进度表</a> · <a href="#ai-notes">写实验记录</a> · <a href="#ai-start">查课程与视频</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-11">← 第 11 周</a><a href="#ai-project">交付清单 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="12 周学习路线"><p>12 周学习路线</p><a href="#ai-week-01"><span>01</span>模型究竟在学什么</a>
+      <a href="#ai-week-02"><span>02</span>损失如何改变一个参数</a>
+      <a href="#ai-week-03"><span>03</span>一次输入一批句子</a>
+      <a href="#ai-week-04"><span>04</span>多读几个字能改善预测吗</a>
+      <a href="#ai-week-05"><span>05</span>注意力如何读前文</a>
+      <a href="#ai-week-06"><span>06</span>把注意力组成一个完整模型</a>
+      <a href="#ai-week-07"><span>07</span>从空文件训练会续写的 GPT</a>
+      <a href="#ai-week-08"><span>08</span>准备没有泄漏的语料</a>
+      <a href="#ai-week-09"><span>09</span>第一次真实文本预训练</a>
+      <a href="#ai-week-10"><span>10</span>训练中断后能继续吗</a>
+      <a href="#ai-week-11"><span>11</span>区分训练改进与解码变化</a>
+      <a href="#ai-week-12"><strong aria-current="page"><span>12</span>独立复现和交付</strong></a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-start" tabindex="-1" aria-label="学习说明与推荐课程">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">课前准备</p><h1>学习说明与推荐课程</h1></header>
+            <details class="ai-mini-nav"><summary>从这里开始</summary><nav aria-label="章节导航"><a href="#ai-lesson-01">第一课 · 手算更新</a>
+      <a href="#ai-labs">实验环境与运行命令</a>
+      <a href="#ai-papers">论文与自测</a></nav></details>
+            <div class="ai-prose">
+      <p><strong>终点</strong>　用 Python 和 PyTorch 从随机参数训练自己的字符级、仅解码器的 Transformer。能独立解释一条文本怎样产生梯度，能保存、恢复、生成和评估。小模型适合观察中文句式、局部连贯性与记忆现象。通用问答、工具调用和可靠推理属于后续目标。</p>
+      <p><strong>学习节奏</strong>　每周 6 小时必修，另有 0–2 小时选修，共 72–96 小时。周次代表学习进度，可以跨自然周。每周两次短课各 60 分钟、两次实践各 120 分钟。视频、阅读和做笔记均计入时间。完成一周时，在<a href="#ai-progress">学习进度</a>留下一条可核对的证据，记录还不会的地方。某周卡住时优先重做最小例子。</p>
+      <p><strong>怎么用已有基础</strong>　Python 的切片、字典、类可以边写边学。线性代数放到矩阵乘法，微积分放到反向传播，概率放到损失函数。先自己写标签、梯度、掩码、训练和生成这五处核心逻辑，再让 Codex 或 Claude Code 给反例、做代码审查。</p>
+      <h2>读什么，看什么</h2>
+      <p>编号对应<a href="#ai-papers">综合讲义第 06 节</a>中的论文、原文链接、视频时间和自测题。每篇先读指定图或段落。首轮精读 <a href="#ai-paper-01">01</a>、<a href="#ai-paper-04">04</a>、<a href="#ai-paper-05">05</a>、<a href="#ai-paper-09">09</a>、<a href="#ai-paper-13">13</a>，其余用来回答当周问题。综合讲义末页的练习可用于复习，和本计划中重合的内容只做一次。</p>
+      <div aria-label="表格，材料、选看范围" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">材料</th>
+      <th scope="col">选看范围</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="材料"><span>吴恩达 <a href="https://www.coursera.org/learn/neural-networks-deep-learning">C1 神经网络与深度学习</a></span></td>
+      <td data-title="选看范围"><span>第 2 单元的梯度下降、计算图、向量化，第 3 单元的非线性与反传</span></td>
+      </tr>
+      <tr>
+      <td data-title="材料"><span>吴恩达 <a href="https://www.coursera.org/learn/deep-neural-network">C2 改善深层神经网络</a></span></td>
+      <td data-title="选看范围"><span>第 1 单元的数据划分与调试，第 2 单元的优化器，第 3 单元的 Softmax</span></td>
+      </tr>
+      <tr>
+      <td data-title="材料"><span>吴恩达 <a href="https://www.coursera.org/learn/nlp-sequence-models">C5 序列模型</a></span></td>
+      <td data-title="选看范围"><span>第 1 单元的语言模型与采样，第 2 单元的嵌入，第 4 单元的 Transformer</span></td>
+      </tr>
+      <tr>
+      <td data-title="材料"><span><a href="https://www.bilibili.com/video/BV13z421U7cs/">3Blue1Brown · GPT</a> · <a href="https://www.bilibili.com/video/BV1TZ421j7Ke/">注意力</a></span></td>
+      <td data-title="选看范围"><span>先建立文字、向量和概率之间的直觉</span></td>
+      </tr>
+      <tr>
+      <td data-title="材料"><span><a href="https://github.com/karpathy/nn-zero-to-hero">Karpathy · Zero to Hero</a></span></td>
+      <td data-title="选看范围"><span>按需要选看 makemore、micrograd、MLP、GPT、Tokenizer</span></td>
+      </tr>
+      <tr>
+      <td data-title="材料"><span><a href="https://zh.d2l.ai/">动手学深度学习</a> · <a href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html">PyTorch 基础</a></span></td>
+      <td data-title="选看范围"><span>前者补数学和中文术语，后者对照张量、自动微分、优化循环</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-plan">← 课程首页</a><a href="#ai-week-01">第 1 周 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="从这里开始"><p>从这里开始</p><a href="#ai-lesson-01">第一课 · 手算更新</a>
+      <a href="#ai-labs">实验环境与运行命令</a>
+      <a href="#ai-papers">论文与自测</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-project" tabindex="-1" aria-label="完成后的项目清单">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 12 周 <span>复现与交付</span></p><h1>完成后的项目清单</h1></header>
+            <div class="ai-prose">
+      <p>下列文件是第 12 周的建议交付结构，具体文件名可在实践时决定。原始语料与权重保留在本机。</p>
+      <pre tabindex="0"><code class="language-text">my_gpt/
+├── README.md              环境、训练、恢复和推理命令
+├── data_manifest.md       来源、划分、去重及统计
+├── vocab.json             训练集字表与特殊符号
+├── config.json            架构和超参数
+├── model.py               自己实现的模型
+├── train.py               从头训练及恢复
+├── generate.py            加载权重、逐字续写
+├── evaluate.py            基线与统一评分
+├── tests/                 标签、形状、因果性、恢复
+├── checkpoints/           最优权重和可续训检查点
+├── runs/                  指标、样例、种子和实验配置
+└── report.md              证据、失败案例和结论
+</code></pre>
+      <p>每次收尾时留三行。<strong>我能解释什么？依据是哪一次计算或实验？下次从哪个具体问题开始？</strong></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-12">← 第 12 周</a><a href="#ai-notes">实验报告 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-lesson-01" tabindex="-1" aria-label="为什么一次训练能让“融”的概率从 50% 升到 64.57%？">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">第 1 周 <span>第一课 · 60 分钟</span></p><h1>为什么一次训练能让“融”的概率从 50% 升到 64.57%？</h1></header>
+            <details class="ai-mini-nav"><summary>本页目录</summary><nav aria-label="章节导航"><a href="#ai-lesson-step-01">1 先把文字变成一道题</a>
+      <a href="#ai-lesson-step-02">2 先预测一次</a>
+      <a href="#ai-lesson-step-03">3 给一次预测打分</a>
+      <a href="#ai-lesson-step-04">4 手算第一次学习</a>
+      <a href="#ai-lesson-step-05">5 用程序验证</a>
+      <a href="#ai-lesson-step-06">6 合上讲义试一次</a>
+      <a href="#ai-quiz">三道小测</a></nav></details>
+            <div class="ai-prose">
+      <p><strong>45 分钟讲练，15 分钟自测。</strong> 本课只研究一个位置、两个候选字。目标是自己说清楚，模型读到十个真实答案之后，究竟改了哪两个数，为什么要这么改。</p>
+      <h2 id="ai-lesson-step-01">1　先把文字变成一道题　5 分钟</h2>
+      <blockquote>
+      <p>我把冰块放到阳光下，冰块慢慢____</p>
+      </blockquote>
+      <p>假设收集了十句完全相同的开头。八句接“融化了。”，两句接“变小了。”。先把一个字或标点当作一个词元（Token），只研究第二个“慢”的下一字。</p>
+      <p>训练时我们有完整的句子。拿其中一小段作演示。</p>
+      <pre tabindex="0"><code class="language-text">原文    冰  块  慢  慢  融  化  。
+输入    冰  块  慢  慢  融  化
+目标    块  慢  慢  融  化  。
+</code></pre>
+      <p>从上往下读每一列。第一个“慢”预测第二个“慢”，第二个“慢”预测“融”。这就得到六道题。代码里只要两次切片。</p>
+      <pre tabindex="0"><code class="language-python">text = "冰块慢慢融化。"
+x, y = text[:-1], text[1:]
+print(list(zip(x, y)))
+</code></pre>
+      <p>这里展示的是<strong>当前位置与标签的配对</strong>。完整 GPT 在每列还能读取它左侧的前文，通过因果掩码屏蔽右侧。训练文本本身就提供标签，这种做法叫自监督学习。<a href="https://zh.d2l.ai/chapter_recurrent-neural-networks/language-model.html">语言模型的条件概率</a></p>
+      <p><strong>停一下。</strong> 把最后的“融化了。”换成“变小了。”，第二个“慢”左侧能看到的内容改变了吗？如果看不出区别，模型能否对十句话都百分百猜对？</p>
+      <h2 id="ai-lesson-step-02">2　先预测一次　8 分钟</h2>
+      <p>在同一个固定前文上，只给“融”和“变”各一个可调整的数，叫<strong>原始分数（logit）</strong>。我们规定初始两个数都是 0。这就是今天这个模型的全部参数。</p>
+      <div aria-label="表格，候选字、初始分数、分数取指数、除以两项之和" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">候选字</th>
+      <th scope="col">初始分数</th>
+      <th scope="col">分数取指数</th>
+      <th scope="col">除以两项之和</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="候选字"><span>融</span></td>
+      <td data-title="初始分数"><span>0</span></td>
+      <td data-title="分数取指数"><span>1</span></td>
+      <td data-title="除以两项之和"><span>1 / 2 = 50%</span></td>
+      </tr>
+      <tr>
+      <td data-title="候选字"><span>变</span></td>
+      <td data-title="初始分数"><span>0</span></td>
+      <td data-title="分数取指数"><span>1</span></td>
+      <td data-title="除以两项之和"><span>1 / 2 = 50%</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>把分数转成概率这一步叫 <strong>Softmax</strong>。分数可以是负数。变成概率后，每一项都在 0 与 1 之间，总和等于 1。</p>
+      <pre tabindex="0"><code class="language-text">P(融) = exp(融的分数) / [exp(融的分数) + exp(变的分数)]
+</code></pre>
+      <p>为什么可以给两个分数同时加上 100？分子和分母都乘上了同一个常数。代码先减去最大分数，用这个性质避免指数过大。</p>
+      <h2 id="ai-lesson-step-03">3　给一次预测打分　8 分钟</h2>
+      <p>如果一句话的真实下一字是“融”，就看模型给“融”分配了多少概率。用自然对数计算这一句的交叉熵损失。</p>
+      <pre tabindex="0"><code class="language-text">单句损失 = −ln(真实下一字的概率)
+</code></pre>
+      <p>同样十句话，我们比较三种固定预测。下表里的 80% 和 99% 是人为假设，用于看清损失如何惩罚过度自信。</p>
+      <div aria-label="表格，给“融”的概率、接“融”的每句损失、接“变”的每句损失、十句平均损失" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">给“融”的概率</th>
+      <th scope="col">接“融”的每句损失</th>
+      <th scope="col">接“变”的每句损失</th>
+      <th scope="col">十句平均损失</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="给“融”的概率"><span>50%</span></td>
+      <td data-title="接“融”的每句损失"><span>0.6931</span></td>
+      <td data-title="接“变”的每句损失"><span>0.6931</span></td>
+      <td data-title="十句平均损失"><span>0.6931</span></td>
+      </tr>
+      <tr>
+      <td data-title="给“融”的概率"><span>80%</span></td>
+      <td data-title="接“融”的每句损失"><span>0.2231</span></td>
+      <td data-title="接“变”的每句损失"><span>1.6094</span></td>
+      <td data-title="十句平均损失"><span>0.5004</span></td>
+      </tr>
+      <tr>
+      <td data-title="给“融”的概率"><span>99%</span></td>
+      <td data-title="接“融”的每句损失"><span>0.0101</span></td>
+      <td data-title="接“变”的每句损失"><span>4.6052</span></td>
+      <td data-title="十句平均损失"><span>0.9291</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>模型把“融”从 80% 推高到 99%，虽然那八句更容易猜对，另外两句的代价却大幅上升。十句平均起来，反而更差。<strong>这就解释了为什么模型有动力给少数答案保留概率。</strong></p>
+      <h2 id="ai-lesson-step-04">4　手算第一次学习　14 分钟</h2>
+      <p>梯度回答一个局部问题。轻轻调高某个分数，平均损失会增大还是减小？梯度为负时，略微增大分数有助于减小损失。</p>
+      <p>本课直接使用 Softmax 与交叉熵组合的导数，第 2 周再推导和用代码验证。<a href="https://zh.d2l.ai/chapter_linear-classification/softmax-regression.html">Softmax 回归与交叉熵</a></p>
+      <pre tabindex="0"><code class="language-text">一条样本对某个分数的梯度 = 该字的预测概率 − 该字是不是本句答案（是 1，否 0）
+</code></pre>
+      <p>先只跟踪“融”这个分数。</p>
+      <div aria-label="表格，真实下一字、每句对“融”的梯度、句数、合计" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">真实下一字</th>
+      <th scope="col">每句对“融”的梯度</th>
+      <th scope="col">句数</th>
+      <th scope="col">合计</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="真实下一字"><span>融</span></td>
+      <td data-title="每句对“融”的梯度"><span>0.5 − 1 = −0.5</span></td>
+      <td data-title="句数"><span>8</span></td>
+      <td data-title="合计"><span>−4</span></td>
+      </tr>
+      <tr>
+      <td data-title="真实下一字"><span>变</span></td>
+      <td data-title="每句对“融”的梯度"><span>0.5 − 0 = +0.5</span></td>
+      <td data-title="句数"><span>2</span></td>
+      <td data-title="合计"><span>+1</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>所以“融”的平均梯度是 <code>(−4 + 1) / 10 = −0.3</code>。同理，“变”的平均梯度是 <code>+0.3</code>。</p>
+      <p>这也等于用预测分布减去这批相同前文的真实频率。程序逐条从原句取答案，最后才平均。没有把 80% 硬编码给模型。</p>
+      <p>把学习率暂时取 1，做一步梯度下降。</p>
+      <pre tabindex="0"><code class="language-text">新分数 = 旧分数 − 学习率 × 平均梯度
+
+融      0 − 1 × (−0.3) = +0.3
+变      0 − 1 × (+0.3) = −0.3
+</code></pre>
+      <p>得到的 0.3 和 −0.3 仍是分数。再把它们转回概率。</p>
+      <pre tabindex="0"><code class="language-text">P(融) = exp(0.3) / [exp(0.3) + exp(−0.3)] ≈ 64.57%
+P(变) ≈ 35.43%
+十句平均损失从 0.69315 降到 0.55749
+</code></pre>
+      <p>第二步为什么更小？此时“融”的平均梯度约为 <code>0.6457 − 0.8 = −0.1543</code>。随着预测接近训练频率，更新幅度逐渐变小。</p>
+      <h2 id="ai-lesson-step-05">5　用程序验证　10 分钟</h2>
+      <p>先<a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包</a>并解压，在学习包的根目录运行。全部使用标准库，下面的三次启动互相独立。</p>
+      <pre tabindex="0"><code class="language-sh">python3 lab/lesson01.py --melt 8 --steps 1
+python3 lab/lesson01.py --melt 8 --steps 20
+python3 lab/lesson01.py --melt 2 --steps 1
+</code></pre>
+      <p>第 0 行是更新前的状态，第 1 行是更新一次后的状态。每行右侧的梯度用于下一次更新。</p>
+      <div aria-label="表格，已更新次数、训练样本中接“融”的句数、P(融)、平均损失" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">已更新次数</th>
+      <th scope="col">训练样本中接“融”的句数</th>
+      <th scope="col">P(融)</th>
+      <th scope="col">平均损失</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="已更新次数"><span>0</span></td>
+      <td data-title="训练样本中接“融”的句数"><span>8</span></td>
+      <td data-title="P(融)"><span>50.00%</span></td>
+      <td data-title="平均损失"><span>0.69315</span></td>
+      </tr>
+      <tr>
+      <td data-title="已更新次数"><span>1</span></td>
+      <td data-title="训练样本中接“融”的句数"><span>8</span></td>
+      <td data-title="P(融)"><span>64.57%</span></td>
+      <td data-title="平均损失"><span>0.55749</span></td>
+      </tr>
+      <tr>
+      <td data-title="已更新次数"><span>20</span></td>
+      <td data-title="训练样本中接“融”的句数"><span>8</span></td>
+      <td data-title="P(融)"><span>79.99%</span></td>
+      <td data-title="平均损失"><span>0.50040</span></td>
+      </tr>
+      <tr>
+      <td data-title="已更新次数"><span>1</span></td>
+      <td data-title="训练样本中接“融”的句数"><span>2</span></td>
+      <td data-title="P(融)"><span>35.43%</span></td>
+      <td data-title="平均损失"><span>0.55749</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>打开<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/lesson01.py">源代码</a>，按顺序找到四处。</p>
+      <ol>
+      <li><code>training_labels</code> 只从句子里取出目标字。</li>
+      <li><code>softmax</code> 将两个分数转换为概率。</li>
+      <li><code>measure</code> 分别计算损失和梯度，此时模型参数没变。</li>
+      <li><code>train</code> 里的 <code>scores = [s - 1.0 * g ...]</code> 才把参数调整到下一步。</li>
+      </ol>
+      <h3>怎样从两个数走到大模型</h3>
+      <div aria-label="表格，环节、今天的两参数模型、两层小 GPT" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">环节</th>
+      <th scope="col">今天的两参数模型</th>
+      <th scope="col"><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">两层小 GPT</a></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="环节"><span>看什么</span></td>
+      <td data-title="今天的两参数模型"><span>只处理这个固定前文</span></td>
+      <td data-title="两层小 GPT"><span>使用词元、位置和注意力读前文</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>学什么</span></td>
+      <td data-title="今天的两参数模型"><span>直接学习两个分数</span></td>
+      <td data-title="两层小 GPT"><span>学习 27,121 个共享参数，计算各位置的词表分数</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>算损失</span></td>
+      <td data-title="今天的两参数模型"><span>只衡量第二个“慢”之后的一个字</span></td>
+      <td data-title="两层小 GPT"><span>词表有 17 个字符，每句话的 17 个预测位置共同计分</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>改参数</span></td>
+      <td data-title="今天的两参数模型"><span>手算分数梯度，普通梯度下降</span></td>
+      <td data-title="两层小 GPT"><span>反向传播把梯度传到各层，AdamW 更新权重</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>生成</span></td>
+      <td data-title="今天的两参数模型"><span>只能给出“融”和“变”的分布</span></td>
+      <td data-title="两层小 GPT"><span>选一个字接到前文末尾，再预测下一个字</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>因此，今天的 50% 是两个相等分数对应的初始概率。实际小 GPT 从随机权重起步，初始词表有 17 个候选，第一步的具体数值会不同。两者都能通过交叉熵学习相同前文下的续写规律。</p>
+      <h2 id="ai-lesson-step-06">6　合上讲义试一次　15 分钟</h2>
+      <p><strong>先独立判断。</strong> 把语料换为五句“融”、五句“变”。初始分数仍是两个 0，一次汇总十条样本的梯度再更新。两个分数会变吗？平均损失会是 0 吗？请把这两个判断分开解释。</p>
+      <p>先写出自己的理由，再完成三道小测。选完就能看到解析，网页不会保存你的选择。</p>
+      <div class="ai-practice" id="ai-quiz">
+      <fieldset class="ai-question"><legend><span>01 · 标签错位</span>按字训练“冰块慢慢融化。”时，第一个“慢”要预测什么？</legend>
+        <label><input type="radio" name="ai-q1" value="A"><span>A　块</span></label>
+        <label><input type="radio" name="ai-q1" value="B" class="ai-correct"><span>B　慢</span></label>
+        <label><input type="radio" name="ai-q1" value="C"><span>C　融</span></label>
+        <div class="ai-reason" aria-live="polite"><p><strong>答对了。</strong><em>再想一想。</em>答案是 B。目标比输入向右挪一个字。第一个“慢”预测第二个“慢”。</p></div>
+      </fieldset>
+      <fieldset class="ai-question"><legend><span>02 · 梯度与损失</span>五句接“融”、五句接“变”。两个分数从 0 起，整批平均梯度下降一步后会怎样？</legend>
+        <label><input type="radio" name="ai-q2" value="A" class="ai-correct"><span>A　分数不变，损失仍大于 0</span></label>
+        <label><input type="radio" name="ai-q2" value="B"><span>B　分数不变，损失等于 0</span></label>
+        <label><input type="radio" name="ai-q2" value="C"><span>C　“融”的分数一定会提高</span></label>
+        <div class="ai-reason" aria-live="polite"><p><strong>答对了。</strong><em>再想一想。</em>答案是 A。相反方向的梯度抵消了，但每个真实字的概率只有一半。平均损失约为 0.693。</p></div>
+      </fieldset>
+      <fieldset class="ai-question"><legend><span>03 · 预测与生成</span>固定前文与参数，模型给“融”八成概率。每次贪心选最高分，独立重来十次会怎样？</legend>
+        <label><input type="radio" name="ai-q3" value="A"><span>A　必定有八次选“融”</span></label>
+        <label><input type="radio" name="ai-q3" value="B"><span>B　概率会在生成时逐渐增大</span></label>
+        <label><input type="radio" name="ai-q3" value="C" class="ai-correct"><span>C　十次都选“融”</span></label>
+        <div class="ai-reason" aria-live="polite"><p><strong>答对了。</strong><em>再想一想。</em>答案是 C。每次贪心选择都取最大值。按分布采样才会引入随机性，十次采样也不保证正好八次。</p></div>
+      </fieldset>
+      </div>
+      <p>想把结果记在本地，可以在学习包里运行<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/quiz01.py">小测脚本</a>。答完三题才会追加记录，输入 q 可中途退出。</p>
+      <pre tabindex="0"><code class="language-sh">python3 lab/quiz01.py
+</code></pre>
+      <details>
+      <summary>作答后核对五五开的情形</summary>
+      <p>两边各五条，单条梯度分别是 −0.5 与 +0.5，平均后为 0，所以两项参数都不变。但真实字每次只分到 0.5 的概率，平均损失仍约为 0.6931。给定相同前文，模型没有额外线索区分这十句。若改成每读一句立刻更新，单步参数可能变化。</p>
+      <p>用 <code>python3 lab/lesson01.py --melt 5 --steps 1</code> 核对。</p>
+      </details>
+      <p><strong>迁移题。</strong> 改成七句“融”、三句“变”。先算两项平均梯度，再算学习率为 1 时的新分数。“融”的概率会一步到 70% 吗？最后用 <code>python3 lab/lesson01.py --melt 7 --steps 1</code> 验证。</p>
+      <details>
+      <summary>核对迁移题，接着做下一次练习</summary>
+      <p>平均梯度为 [−0.2, +0.2]。新分数为 [+0.2, −0.2]，对应的“融”约为 59.87%。一步更新沿局部降低损失的方向调分数。学习率控制步长，不能保证刚好走到最优点。</p>
+      <p>下次把十句原文里的两个“慢”都标出来。只知道最后一个字是“慢”时，一共有多少个可计数的位置？如果知道末尾两个字是“慢慢”，分母怎么变？这是第 1 周第二次学习的起点。</p>
+      </details>
+      <p><a href="#ai-progress">记录卡住的地方</a> · <a href="#ai-week-01">返回周计划</a></p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-week-01">← 第 1 周</a><a href="#ai-labs">运行实验 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="本页目录"><p>本页目录</p><a href="#ai-lesson-step-01">1 先把文字变成一道题</a>
+      <a href="#ai-lesson-step-02">2 先预测一次</a>
+      <a href="#ai-lesson-step-03">3 给一次预测打分</a>
+      <a href="#ai-lesson-step-04">4 手算第一次学习</a>
+      <a href="#ai-lesson-step-05">5 用程序验证</a>
+      <a href="#ai-lesson-step-06">6 合上讲义试一次</a>
+      <a href="#ai-quiz">三道小测</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-guide" tabindex="-1" aria-label="从零理解大语言模型">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">综合讲义 <span>8 节</span></p><h1>从零理解大语言模型</h1></header>
+            <details class="ai-mini-nav"><summary>本页目录</summary><nav aria-label="章节导航"><a href="#ai-guide-01">01 从一个空格开始</a>
+      <a href="#ai-guide-02">02 模型怎样把文字变成分数</a>
+      <a href="#ai-guide-03">03 模型如何从随机参数学会续写</a>
+      <a href="#ai-guide-04">04 从续写模型到对话助手</a>
+      <a href="#ai-guide-05">05 先看哪些视频</a>
+      <a href="#ai-guide-06">06 16 篇核心论文与配套视频</a>
+      <a href="#ai-guide-07">07 20 个关键词</a>
+      <a href="#ai-guide-08">08 第一周的可选复习清单</a></nav></details>
+            <div class="ai-prose">
+      <p>一段中文续写，16 篇论文，20 个关键词。主线是 GPT 类自回归语言模型，重点是学会从随机参数训练自己的模型。建议先读前四节，做完实验后再按问题读论文。</p>
+      <p><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/llm-guide.pdf">打开 PDF 阅读版</a> · <a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">实验一 · 学习续写概率</a> · <a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">实验二 · 使用远处的线索</a></p>
+      <h2 id="ai-guide-01">01　从一个空格开始</h2>
+      <p>GPT 这类大语言模型是由大量可调参数组成的神经网络。它把前文切成词元（token），再给每个可能的下一个词元（next token）分配概率。训练时，原文中真实的下一个词元提供答案。模型据此计算损失，通过反向传播求出梯度，再由优化器更新参数。生成时，模型用固定的参数反复预测，把选出的词元接回前文。</p>
+      <blockquote>
+      <p>我把冰块放到阳光下，冰块慢慢____</p>
+      </blockquote>
+      <p>你可能想到“融化了”，也可能想到“变小了”。两种续写都通顺。模型要回答的问题很具体。<strong>给定已经看见的文字，各种后续分别有多大概率？</strong></p>
+      <p>用程序接口来表示，<code>model(词元编号序列, 参数) → 每个位置的候选分数</code>。模型的<strong>结构</strong>决定如何计算，<strong>参数</strong>保存从文本学到的规律，<strong>上下文</strong>是这一次输入的内容。训练会改变参数，普通生成会不断延长上下文。</p>
+      <p>语言模型把整段文字的联合概率拆成一系列条件概率。例如，给定一段前文，接着生成“融化”的概率，等于先生成“融”的概率，乘以已经生成“融”后再生成“化”的条件概率。后一个概率要用更新过的前文重新计算。<a href="https://www.jmlr.org/papers/v3/bengio03a.html">神经概率语言模型，第 2 节</a></p>
+      <p><strong>为什么猜下一个词元能学到这么多？</strong> 想正确续写“她拿起伞，因为外面正在……”，要利用语义关联。续写一段程序还要利用变量作用域和语法结构。很多任务都能给同一个预测目标提供信号。预测得通顺和事实正确是两项不同的指标，尤其要单独验证数值、引文和推理结论。</p>
+      <h2 id="ai-guide-02">02　模型怎样把文字变成分数</h2>
+      <p>下面的数字来自<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">本课的两层小 GPT</a>。为便于检查，它将每个汉字和标点当成一个词元。生产模型一般有自己的分词规则，一个汉字可能映射成多个词元，多个字也可能合成一个词元。</p>
+      <div aria-label="表格，环节、输入和输出、为什么需要这一步" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">环节</th>
+      <th scope="col">输入和输出</th>
+      <th scope="col">为什么需要这一步</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="环节"><span>分词</span></td>
+      <td data-title="输入和输出"><span>前文 14 个字符 → 14 个 ID</span></td>
+      <td data-title="为什么需要这一步"><span>给离散符号分配编号，编号的大小没有语义顺序。</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>嵌入与位置</span></td>
+      <td data-title="输入和输出"><span>14 个 ID → 14 × 32</span></td>
+      <td data-title="为什么需要这一步"><span>根据 ID 查向量，再加上位置向量。两个“慢”共享词元向量，但位置不同。</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>两个 Transformer 块</span></td>
+      <td data-title="输入和输出"><span>14 × 32 → 14 × 32</span></td>
+      <td data-title="为什么需要这一步"><span>自注意力汇总可见信息，前馈网络逐位置变换特征，残差连接和归一化帮助深层训练。</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>输出投影</span></td>
+      <td data-title="输入和输出"><span>14 × 32 → 14 × 17</span></td>
+      <td data-title="为什么需要这一步"><span>每个位置产生对 17 个候选的原始分数，叫 logits。生成时取最后一行。</span></td>
+      </tr>
+      <tr>
+      <td data-title="环节"><span>Softmax</span></td>
+      <td data-title="输入和输出"><span>17 个分数 → 17 个概率</span></td>
+      <td data-title="为什么需要这一步"><span>归一化后各候选概率之和为 1。训练时 PyTorch 交叉熵直接接收原始分数。</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h3>把自注意力拆成四个动作</h3>
+      <ol>
+      <li>每个位置的向量经过不同的线性投影，产生查询 Q、键 K、值 V。</li>
+      <li>用当前位置的 Q 和各位置的 K 做点积，再除以每个头的维度的平方根。分数越高，该位置在本次汇总中就可能占越大权重。</li>
+      <li>因果掩码把未来位置的分数设为负无穷，沿可见位置做 softmax，得到一组权重。</li>
+      <li>用这些权重对 V 求加权和。多个头独立计算，再把结果拼接、投影。前馈网络随后在每个位置上加工信息。</li>
+      </ol>
+      <p><code>Attention(Q,K,V) = softmax(QKᵀ / √d + M) V</code>，其中 M 的可见位置为 0，未来位置为负无穷。注意力里的 softmax 在<strong>上下文位置</strong>之间分配权重，最终输出的 softmax 在<strong>词表候选</strong>之间分配概率。两者归一化的对象不同。<a href="https://arxiv.org/pdf/1706.03762">原论文第 3 节</a> · <a href="https://www.bilibili.com/video/BV1TZ421j7Ke/">3Blue1Brown 注意力动画</a></p>
+      <p>举一个因果性测试。把“融化了。”换成“变小了。”，前 14 个位置的分数应保持一致。否则模型可能提前读到了要预测的答案。实验脚本每次打印训练进度时都会检查这个条件。</p>
+      <h2 id="ai-guide-03">03　模型如何从随机参数学会续写</h2>
+      <p><strong>答案来自文本自身。</strong> 把原文错开一位，输入和标签就有了。下方只展示句尾，前文仍然在输入中。</p>
+      <pre tabindex="0"><code class="language-text">输入位置     冰   块   慢   慢   融   化   了
+目标词元     块   慢   慢   融   化   了   。
+</code></pre>
+      <p>第二个“慢”所在的位置要预测“融”。训练时整句已知，因果掩码让许多位置能够同时学习，又不会看到未来。18 字的句子在这个实现里提供 17 个预测目标。</p>
+      <pre tabindex="0"><code class="language-python">x, y = ids[:, :-1], ids[:, 1:]                  # 同一段文本错开一位
+logits = model(x)                               # 前向计算
+loss = F.cross_entropy(logits.flatten(0, 1), y.flatten())
+optimizer.zero_grad(set_to_none=True)            # 清空上轮累积的梯度
+loss.backward()                                 # 链式法则求各参数的梯度
+optimizer.step()                                # 根据梯度和优化器状态调整权重
+</code></pre>
+      <p>交叉熵衡量模型分给目标词元的概率。以自然对数计，目标概率为 0.1 时，单次损失约 2.303。概率提高到 0.9 时，损失约 0.105。把所有有效位置的损失取平均，得到这个批次的优化目标。<a href="https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html">PyTorch 交叉熵</a></p>
+      <p><strong>一行梯度怎样改变预测？</strong> 先只考虑“融、变”两个候选，分数从 [0, 0] 开始，预测为 [0.5, 0.5]。若同一前文的目标频率是 [0.8, 0.2]，平均交叉熵对这两个分数的梯度为“预测减目标”，即 [−0.3, +0.3]。把分数暂时当成参数、学习率取 1，走一步普通梯度下降得到 [+0.3, −0.3]，“融”的概率就升至约 64.6%。实际实验有 17 个候选，梯度沿网络传回每层，使用 AdamW 更新参数。<a href="https://www.youtube.com/watch?v=uJryes5Vk1o">吴恩达讲梯度下降</a></p>
+      <h3>动手验证　同一句话可以有两个正确结尾</h3>
+      <p>十条自造文本共享前缀“我把冰块放到阳光下，冰块慢慢”。把其中 8 条写成“融化了。”，另 2 条写成“变小了。”。程序只读取完整句子，没有把 80% 作为目标概率喂给模型。</p>
+      <p>先<a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包</a>并解压，在学习包的根目录运行。首次运行 uv 可能需要联网安装 PyTorch 和 NumPy，训练用 CPU，不下载预训练权重，不调用在线模型。</p>
+      <pre tabindex="0"><code class="language-sh">uv run --python 3.12 lab/ice_gpt.py
+uv run --python 3.12 lab/ice_gpt.py --melt 5
+uv run --python 3.12 lab/ice_gpt.py --melt 2
+</code></pre>
+      <div aria-label="表格，训练语料里的“融 / 变”次数、200 次更新后 P(融)、P(变)、分叉位置损失、全句平均损失" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">训练语料里的“融 / 变”次数</th>
+      <th scope="col">200 次更新后 P(融)</th>
+      <th scope="col">P(变)</th>
+      <th scope="col">分叉位置损失</th>
+      <th scope="col">全句平均损失</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="训练语料里的“融 / 变”次数"><span>8 / 2</span></td>
+      <td data-title="200 次更新后 P(融)"><span>79.79%</span></td>
+      <td data-title="P(变)"><span>19.91%</span></td>
+      <td data-title="分叉位置损失"><span>0.50342</span></td>
+      <td data-title="全句平均损失"><span>0.03145</span></td>
+      </tr>
+      <tr>
+      <td data-title="训练语料里的“融 / 变”次数"><span>5 / 5</span></td>
+      <td data-title="200 次更新后 P(融)"><span>49.85%</span></td>
+      <td data-title="P(变)"><span>49.88%</span></td>
+      <td data-title="分叉位置损失"><span>0.69589</span></td>
+      <td data-title="全句平均损失"><span>0.04273</span></td>
+      </tr>
+      <tr>
+      <td data-title="训练语料里的“融 / 变”次数"><span>2 / 8</span></td>
+      <td data-title="200 次更新后 P(融)"><span>19.90%</span></td>
+      <td data-title="P(变)"><span>79.83%</span></td>
+      <td data-title="分叉位置损失"><span>0.50309</span></td>
+      <td data-title="全句平均损失"><span>0.03145</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>实测环境为 Python 3.12、PyTorch 2.16.0、CPU、随机种子 42。两层、四头、宽度 32，共 27,121 个可训练参数。每次从头训练，结果可能随版本和设备略有变化。剩余概率在其他 15 个候选上。</p>
+      <p><strong>为什么损失降不到 0？</strong> 对 8 / 2 的分叉，最优分布就是 0.8 和 0.2。平均损失的下界为 <code>−0.8 ln(0.8) − 0.2 ln(0.2) ≈ 0.5004</code>。只有这一个位置的答案不唯一，所以整句 17 个位置的平均下界约为 0.02944。把概率全部押在“融”上会给另外两句造成极大损失。</p>
+      <p><strong>证据的边界。</strong> 这个实验测量已见样本上的频率拟合。它无法证明模型懂物理或能泛化。下一次训练真实语料时，先按完整文档去重并分出训练、验证和测试集，再切窗口。验证集用来选择配置。固定配置后在测试集上报告结果。比较困惑度时要固定分词器、语料、上下文与评分位置。<a href="https://huggingface.co/docs/transformers/perplexity">困惑度的定义与切窗</a></p>
+      <h3>进阶实验　它能利用十几个字之前的线索吗？</h3>
+      <blockquote>
+      <p>小明把<strong>红</strong>球放进纸盒。打开纸盒，里面的球是____<br/>
+      小明把<strong>蓝</strong>球放进纸盒。打开纸盒，里面的球是____</p>
+      </blockquote>
+      <p>两句话只有一个字不同。只看最近六个字“，里面的球是”，模型无法知道该填哪种颜色。看完整句子时，需要把前面出现过的颜色传到末尾。自注意力可以在相隔很远的两个位置之间传递信息。</p>
+      <p><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">第二个实验</a>沿用第一个实验的网络结构，重新随机初始化。用 8 个人名、4 种容器和 4 种颜色生成句子。按“人名与容器”分组，24 组进入训练集，共 96 句。另留 8 组共 32 句，每组四种颜色各出现一次。比如训练时分别见过“小明”和“纸盒”，但没见过“小明把球放进纸盒”的组合。</p>
+      <pre tabindex="0"><code class="language-sh">uv run --python 3.12 lab/recall_colors.py
+</code></pre>
+      <div aria-label="表格，用什么预测下一个字、留出集答对数、说明" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">用什么预测下一个字</th>
+      <th scope="col">留出集答对数</th>
+      <th scope="col">说明</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="用什么预测下一个字"><span>只看末六字，按训练频率选一个颜色</span></td>
+      <td data-title="留出集答对数"><span>8 / 32</span></td>
+      <td data-title="说明"><span>所有末六字相同，四种颜色各占四分之一。</span></td>
+      </tr>
+      <tr>
+      <td data-title="用什么预测下一个字"><span>从头训练 100 步的小 GPT，读完整前文</span></td>
+      <td data-title="留出集答对数"><span>32 / 32</span></td>
+      <td data-title="说明"><span>评测时只输入到“是”为止，逐条预测下一字。</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>在“小明、纸盒”这一组中，只把前面的“红”换成“蓝”，最高概率的字也从“红”变为“蓝”。这表明模型的预测会随远处线索改变。</p>
+      <p><strong>再做一个更严格的对照。</strong> 冻结刚训练好的模型，把每个测试句里的人名移到第二句。总字数、每个字的出现次数、问题和答案都不变。</p>
+      <div aria-label="表格，只改变人名的位置、同一模型答对数" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">只改变人名的位置</th>
+      <th scope="col">同一模型答对数</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="只改变人名的位置"><span><strong>小明</strong>把红球放进纸盒。打开纸盒，里面的球是____</span></td>
+      <td data-title="同一模型答对数"><span>32 / 32</span></td>
+      </tr>
+      <tr>
+      <td data-title="只改变人名的位置"><span>把红球放进纸盒。<strong>小明</strong>打开纸盒，里面的球是____</span></td>
+      <td data-title="同一模型答对数"><span>8 / 32</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>表中各展示一条样例，分数按每种句式的 32 条样本统计。分数下降说明模型很依赖训练时的句式。它可能学会了从固定位置复制颜色。要确认具体机制，还需要单独控制颜色的位置、前后文和句子结构。所以评估时应分别报告“换组合”和“换句式”的结果。</p>
+      <p><strong>结果有多稳定？</strong> 脚本默认种子为 42。在上面的运行命令末尾加 <code>--seed 7</code> 或 <code>--seed 123</code> 可以换一组初始参数。三个种子在原句式下都答对 32 题，换句式后分别答对 8、8、13 题。三次都出现下降，下降幅度取决于初始化。</p>
+      <h2 id="ai-guide-04">04　从续写模型到对话助手</h2>
+      <p><strong>生成时</strong>，只给前文，固定权重，计算末位置的概率，选出一个词元，拼回去再算。贪心解码每步取最高分。在 8 / 2 实验里，重复贪心生成通常都会得到“融化了。”。按原分布采样才可能在多次生成中观察到不同续写。温度会改变采样分布，KV 缓存复用前缀在各层的键和值，从而减少重复计算。这些操作都不要求更新权重。<a href="https://huggingface.co/docs/transformers/en/generation_strategies">解码方法</a> · <a href="https://huggingface.co/docs/transformers/en/cache_explanation">KV 缓存原理</a></p>
+      <p><strong>为什么模型开始听指令？</strong> 预训练让模型在许多上下文里学会续写。若想让它回答“请用一句话给小学生解释冰为什么会化”，可以从三个层次考虑。</p>
+      <ul>
+      <li><strong>上下文学习</strong>　提示里给出示例，模型在本次上下文里按照示例作答。权重不变。<a href="https://arxiv.org/pdf/2005.14165">GPT-3 图 2.1</a></li>
+      <li><strong>监督微调</strong>　准备问题与示范回答，用训练来提高这类回答的概率。可只对需要模型生成的回答部分计损失。<a href="https://arxiv.org/pdf/2203.02155">InstructGPT 图 2</a></li>
+      <li><strong>偏好与奖励</strong>　对同题的两个回答标出更好的一条。经典 RLHF 可先学奖励模型再优化策略，标准 DPO 可直接从偏好对学习。对于可验证的数学和代码任务，也能用规则或测试结果构造奖励。它们是不同选择，实际系统会按目标组合。<a href="https://arxiv.org/pdf/2305.18290">DPO 第 4 节</a> · <a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a></li>
+      </ul>
+      <p><strong>训练与推理的边界。</strong> 同一种架构可以使用多种训练目标。LoRA 决定调整哪些参数，SFT 决定用怎样的示范学习，生成时的温度决定怎样选词。流畅的说法、经得起核对的事实和符合人类偏好的回答，需要分别评价。</p>
+      <h2 id="ai-guide-05">05　先看哪些视频</h2>
+      <p>零基础先看前两条，再根据薄弱环节选课。双语指带中文字幕的官方视频。时间点按照作者提供的章节标记，平台可能要求登录或提供不同地区的播放方式。</p>
+      <div aria-label="表格，视频、语言、建议看法" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">视频</th>
+      <th scope="col">语言</th>
+      <th scope="col">建议看法</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.bilibili.com/video/BV13z421U7cs/">3Blue1Brown · GPT 是什么</a></span></td>
+      <td data-title="语言"><span>双语</span></td>
+      <td data-title="建议看法"><span>12:27 看词嵌入，20:22 看向量如何变回词表分数。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.bilibili.com/video/BV1TZ421j7Ke/">3Blue1Brown · 直观解释注意力机制</a></span></td>
+      <td data-title="语言"><span>双语</span></td>
+      <td data-title="建议看法"><span>04:29 看查询和键，11:08 看掩码，13:10 看值向量。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.bilibili.com/video/BV1aTxMehEjK/">3Blue1Brown · 前馈网络与知识表示</a></span></td>
+      <td data-title="语言"><span>双语</span></td>
+      <td data-title="建议看法"><span>观察前馈层怎样加工特征，想想知识为何分布在许多参数中。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.youtube.com/watch?v=uJryes5Vk1o">吴恩达 · 梯度下降</a></span></td>
+      <td data-title="语言"><span>英文</span></td>
+      <td data-title="建议看法"><span>先分清损失、梯度和更新步长，再看第 03 篇的 Adam。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.coursera.org/learn/nlp-sequence-models">吴恩达 · 序列模型</a></span></td>
+      <td data-title="语言"><span>英文</span></td>
+      <td data-title="建议看法"><span>选看第 1 周语言建模与采样、第 4 周自注意力与多头注意力。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.youtube.com/watch?v=TigfpYPJk1s">李宏毅 · 一堂课搞懂生成式人工智能的原理</a></span></td>
+      <td data-title="语言"><span>中文</span></td>
+      <td data-title="建议看法"><span>适合作为第一遍中文总览。先弄清楚模型输入、输出和训练信号。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.youtube.com/watch?v=kCc8FmEb1nY">Karpathy · 从零手写 GPT</a></span></td>
+      <td data-title="语言"><span>英文</span></td>
+      <td data-title="建议看法"><span>22:11 看二元基线，01:02:00 写自注意力，01:21:59 写多头。</span></td>
+      </tr>
+      <tr>
+      <td data-title="视频"><span><a href="https://www.youtube.com/watch?v=7xTGNNLPyMI">Karpathy · 深入理解类 ChatGPT 模型</a></span></td>
+      <td data-title="语言"><span>英文</span></td>
+      <td data-title="建议看法"><span>07:47 看分词，26:01 看生成，59:23 看预训练如何过渡到后训练。</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2 id="ai-guide-06">06　16 篇核心论文与配套视频</h2>
+      <p><a href="#ai-papers">打开论文导读</a>，查看每篇的原文、推荐章节、配套视频、读后问题和参考答案。</p>
+      <h2 id="ai-guide-07">07　20 个关键词</h2>
+      <div aria-label="表格，序号、中文或常用名称、英文或缩写、一句话解释" class="ai-table ai-flex-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">序号</th>
+      <th scope="col">中文或常用名称</th>
+      <th scope="col">英文或缩写</th>
+      <th scope="col">一句话解释</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td data-title="序号"><span>01</span></td>
+      <td data-title="中文或常用名称"><span>词元</span></td>
+      <td data-title="英文或缩写"><span>Token</span></td>
+      <td data-title="一句话解释"><span>模型读写的一个单位，可能是字、子词或字节片段。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>02</span></td>
+      <td data-title="中文或常用名称"><span>分词器</span></td>
+      <td data-title="英文或缩写"><span>Tokenizer</span></td>
+      <td data-title="一句话解释"><span>按固定规则把文本转为编号序列，也能将编号解码成文本。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>03</span></td>
+      <td data-title="中文或常用名称"><span>词元嵌入</span></td>
+      <td data-title="英文或缩写"><span>Embedding</span></td>
+      <td data-title="一句话解释"><span>按编号查出一行可学习的向量。编号大小本身没有语义。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>04</span></td>
+      <td data-title="中文或常用名称"><span>位置编码</span></td>
+      <td data-title="英文或缩写"><span>Positional encoding</span></td>
+      <td data-title="一句话解释"><span>提供顺序信息。可学习位置向量和旋转位置编码是两种做法。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>05</span></td>
+      <td data-title="中文或常用名称"><span>Transformer</span></td>
+      <td data-title="英文或缩写"><span>Transformer</span></td>
+      <td data-title="一句话解释"><span>把注意力、前馈网络等模块堆叠成能处理序列的网络架构。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>06</span></td>
+      <td data-title="中文或常用名称"><span>自注意力</span></td>
+      <td data-title="英文或缩写"><span>Self-attention</span></td>
+      <td data-title="一句话解释"><span>用查询与键的匹配程度，决定怎样加权汇总可见位置的值。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>07</span></td>
+      <td data-title="中文或常用名称"><span>因果掩码</span></td>
+      <td data-title="英文或缩写"><span>Causal mask</span></td>
+      <td data-title="一句话解释"><span>预测下一词元时，挡住当前输入位置右侧的内容。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>08</span></td>
+      <td data-title="中文或常用名称"><span>前馈网络</span></td>
+      <td data-title="英文或缩写"><span>FFN</span></td>
+      <td data-title="一句话解释"><span>对每个位置分别应用同一套非线性变换，处理汇总后的特征。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>09</span></td>
+      <td data-title="中文或常用名称"><span>模型参数</span></td>
+      <td data-title="英文或缩写"><span>Parameters</span></td>
+      <td data-title="一句话解释"><span>训练可以调整并保存的数值，例如嵌入表和线性层的权重。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>10</span></td>
+      <td data-title="中文或常用名称"><span>原始分数</span></td>
+      <td data-title="英文或缩写"><span>Logits</span></td>
+      <td data-title="一句话解释"><span>模型给词表中各候选的分数，可以为负，尚未归一化。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>11</span></td>
+      <td data-title="中文或常用名称"><span>归一化指数函数</span></td>
+      <td data-title="英文或缩写"><span>Softmax</span></td>
+      <td data-title="一句话解释"><span>将一组分数转换为和为 1 的概率分布。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>12</span></td>
+      <td data-title="中文或常用名称"><span>交叉熵损失</span></td>
+      <td data-title="英文或缩写"><span>Cross-entropy loss</span></td>
+      <td data-title="一句话解释"><span>对确定标签，损失为正确词元概率的负对数。越小越好。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>13</span></td>
+      <td data-title="中文或常用名称"><span>反向传播</span></td>
+      <td data-title="英文或缩写"><span>Backpropagation</span></td>
+      <td data-title="一句话解释"><span>用链式法则求损失对各个可训练参数的梯度。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>14</span></td>
+      <td data-title="中文或常用名称"><span>优化器</span></td>
+      <td data-title="英文或缩写"><span>Optimizer</span></td>
+      <td data-title="一句话解释"><span>根据梯度、学习率和内部状态更新参数，常见的有 AdamW。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>15</span></td>
+      <td data-title="中文或常用名称"><span>预训练</span></td>
+      <td data-title="英文或缩写"><span>Pretraining</span></td>
+      <td data-title="一句话解释"><span>在大量文本上利用自监督目标学习通用语言规律。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>16</span></td>
+      <td data-title="中文或常用名称"><span>自回归生成</span></td>
+      <td data-title="英文或缩写"><span>Autoregressive generation</span></td>
+      <td data-title="一句话解释"><span>把刚选出的词元接回前文，循环预测直到满足停止条件。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>17</span></td>
+      <td data-title="中文或常用名称"><span>上下文学习</span></td>
+      <td data-title="英文或缩写"><span>In-context learning</span></td>
+      <td data-title="一句话解释"><span>通过提示里的指令或示例适应任务，通常无须更改权重。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>18</span></td>
+      <td data-title="中文或常用名称"><span>监督微调</span></td>
+      <td data-title="英文或缩写"><span>SFT</span></td>
+      <td data-title="一句话解释"><span>用示范输入和期望输出继续训练，教模型按任务要求作答。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>19</span></td>
+      <td data-title="中文或常用名称"><span>人类反馈强化学习</span></td>
+      <td data-title="英文或缩写"><span>RLHF</span></td>
+      <td data-title="一句话解释"><span>用人类反馈构造奖励信号，再用强化学习优化模型行为。</span></td>
+      </tr>
+      <tr>
+      <td data-title="序号"><span>20</span></td>
+      <td data-title="中文或常用名称"><span>直接偏好优化</span></td>
+      <td data-title="英文或缩写"><span>DPO</span></td>
+      <td data-title="一句话解释"><span>从同一提示下的成对偏好直接训练模型，常用固定参考模型。</span></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2 id="ai-guide-08">08　第一周的可选复习清单</h2>
+      <p>这份清单按 6 小时列出讲义中的练习。正式学习按<a href="#ai-plan">12 周主计划</a>安排，已完成的内容不用再做一遍。</p>
+      <ul>
+      <li><strong>50 分钟</strong>　看 3Blue1Brown 第 5、6 章的主要片段。合上视频，把文字到概率的步骤画出来。</li>
+      <li><strong>60 分钟</strong>　看<a href="https://www.youtube.com/watch?v=uJryes5Vk1o">吴恩达的梯度下降</a>和<a href="https://www.youtube.com/watch?v=JXQT_vxqwIs">Adam</a>，手算二候选的一次更新。</li>
+      <li><strong>70 分钟</strong>　先写出对三种训练比例的猜测，再跑<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">中文小实验</a>。解释为什么 50% 附近的微小误差能改变贪心输出。</li>
+      <li><strong>90 分钟</strong>　选读第 01、04、05 篇的指定段落，在代码中定位嵌入、因果掩码、前馈网络与损失。</li>
+      <li><strong>60 分钟</strong>　看 <a href="https://www.youtube.com/watch?v=kCc8FmEb1nY&amp;t=3720s">Karpathy 的自注意力实现</a>。在临时副本中关掉因果掩码，检查原有断言能否发现泄漏。</li>
+      <li><strong>30 分钟</strong>　合上资料，向另一位工程师讲清“模型怎样学到 80%”“为什么 80% 不等于每十次必出八次”“如何检查训练数据泄漏”。</li>
+      </ul>
+      <p>若本周还有 2 小时，先跑<a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">颜色实验</a>，再读 09 和 13，分别写下“我会怎样划分数据”和“我会怎样收集示范”。把实验的假设、结果与局限留在同一页。</p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-lesson-01">← 第一课</a><a href="#ai-papers">论文导读 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="本页目录"><p>本页目录</p><a href="#ai-guide-01">01 从一个空格开始</a>
+      <a href="#ai-guide-02">02 模型怎样把文字变成分数</a>
+      <a href="#ai-guide-03">03 模型如何从随机参数学会续写</a>
+      <a href="#ai-guide-04">04 从续写模型到对话助手</a>
+      <a href="#ai-guide-05">05 先看哪些视频</a>
+      <a href="#ai-guide-06">06 16 篇核心论文与配套视频</a>
+      <a href="#ai-guide-07">07 20 个关键词</a>
+      <a href="#ai-guide-08">08 第一周的可选复习清单</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-papers" tabindex="-1" aria-label="16 篇核心论文与配套视频">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">综合讲义 <span>第 06 节</span></p><h1>16 篇核心论文与配套视频</h1></header>
+            <details class="ai-mini-nav"><summary>按主题查阅</summary><nav aria-label="章节导航"><a href="#ai-group-1">语言建模与网络基础</a>
+      <a href="#ai-group-2">从预训练到规模化</a>
+      <a href="#ai-group-3">数据、算力与高效实现</a>
+      <a href="#ai-group-4">对齐与推理能力</a>
+      <a href="#ai-guide-07">07 关键词速查</a></nav></details>
+            <div class="ai-prose">
+      <p>这是面向“自己从零训练语言模型”的精选路径，按学习依赖排序。年份采用首次公开或正式发表年份，Adam 采用 ICLR 2015 年份。精读和带读直接讨论论文，专题讲其中的方法，实现视频跟着写代码。</p>
+      <p><strong>第一遍只读 5 篇。</strong> 01 看模型如何学向量，04 看注意力，05 看生成式预训练，09 看真实数据如何准备，13 看助手如何学习指令。时间有限时，每篇先看图、相关段落和配套视频，能回答自测题再继续。李沐的中文精读另附 <a href="https://github.com/mli/paper-reading">作者公开目录</a> 中的 YouTube 同课链接。</p>
+      <nav aria-label="按编号读论文" class="ai-paperlist"><a href="#ai-paper-01"><span>01</span> 神经语言模型</a><a href="#ai-paper-02"><span>02</span> BPE 子词分词</a><a href="#ai-paper-03"><span>03</span> Adam 优化器</a><a href="#ai-paper-04"><span>04</span> Transformer</a><a href="#ai-paper-05"><span>05</span> GPT 初代</a><a href="#ai-paper-06"><span>06</span> BERT</a><a href="#ai-paper-07"><span>07</span> GPT-3</a><a href="#ai-paper-08"><span>08</span> Chinchilla</a><a href="#ai-paper-09"><span>09</span> Llama 3</a><a href="#ai-paper-10"><span>10</span> FlashAttention</a><a href="#ai-paper-11"><span>11</span> DeepSeek-V3</a><a href="#ai-paper-12"><span>12</span> LoRA</a><a href="#ai-paper-13"><span>13</span> InstructGPT</a><a href="#ai-paper-14"><span>14</span> DPO</a><a href="#ai-paper-15"><span>15</span> 思维链提示 CoT</a><a href="#ai-paper-16"><span>16</span> DeepSeek-R1</a></nav><h2 id="ai-group-1">语言建模与网络基础</h2>
+      <h3 class="ai-paper-title" id="ai-paper-01"><span>01</span> 神经语言模型 <small>2003</small></h3>
+      <p><a href="https://www.jmlr.org/papers/v3/bengio03a.html">A Neural Probabilistic Language Model</a> · Bengio 等 · <a href="https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf">打开原文 PDF</a></p>
+      <p>同时学习词向量和下一个词的概率。相似的前文能共享学到的规律，即使完整短语从未出现也能得到预测。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1 与第 2 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=TCH_1BHY58I&amp;t=108s">Karpathy · MLP 语言模型</a> 带读 / 英文，从 01:48 看到 09:03。</li>
+      <li><strong>读后自测</strong> 如果某个完整短语从没出现，网络为什么还能给它打分？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>相似词可以共享向量空间中的规律，模型用共享函数给新组合打分。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-02"><span>02</span> BPE 子词分词 <small>2016</small></h3>
+      <p><a href="https://aclanthology.org/P16-1162/">Neural Machine Translation of Rare Words with Subword Units</a> · Sennrich 等 · <a href="https://aclanthology.org/P16-1162.pdf">打开原文 PDF</a></p>
+      <p>把频繁相邻的符号逐步合并，常见片段可以缩短，罕见词也能拆开表达。论文从机器翻译切入，视频演示字节级实现。</p>
+      <ul>
+      <li><strong>先读</strong> 第 3.2 节与图 1。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=zduSFxRajkE&amp;t=1430s">Karpathy · 手写分词器</a> 实现 / 英文，从 23:50 看到 39:20。</li>
+      <li><strong>读后自测</strong> 词表扩大时，序列长度和输出层参数量可能怎样变化？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>同样文本通常能切得更短。若向量宽度不变，词表投影矩阵通常更大。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-03"><span>03</span> Adam 优化器 <small>2015</small></h3>
+      <p><a href="https://arxiv.org/abs/1412.6980">Adam: A Method for Stochastic Optimization</a> · Kingma 与 Ba · <a href="https://arxiv.org/pdf/1412.6980">打开原文 PDF</a></p>
+      <p>用梯度和梯度平方的滑动平均估计更新方向与尺度。先分清反向传播负责算梯度，优化器负责更新参数。</p>
+      <ul>
+      <li><strong>先读</strong> 算法 1 与第 2.1 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=JXQT_vxqwIs">吴恩达 · Adam 优化算法</a> 专题 / 英文。</li>
+      <li><strong>读后自测</strong> 如果只恢复模型权重，续训第一步少了哪些信息？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>梯度及其平方的滑动平均、优化器步数等状态。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-04"><span>04</span> Transformer <small>2017</small></h3>
+      <p><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a> · Vaswani 等 · <a href="https://arxiv.org/pdf/1706.03762">打开原文 PDF</a></p>
+      <p>自注意力让位置之间交换信息，前馈网络逐位置加工表示。原论文同时有编码器和解码器，读 GPT 时重点看带因果掩码的自注意力。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1、图 2 与第 3.2 节。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1pu411o7BE/">李沐 · Transformer 逐段精读</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=nzqlFIcCSWQ">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 把后半句替换掉，前面各位置的输出应该改变吗？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>因果模型在评估模式下应保持前缀输出不变。可把它写成自动化测试。</p>
+      </details>
+      <h2 id="ai-group-2">从预训练到规模化</h2>
+      <h3 class="ai-paper-title" id="ai-paper-05"><span>05</span> GPT 初代 <small>2018</small></h3>
+      <p><a href="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf">Improving Language Understanding by Generative Pre-Training</a> · Radford 等 · 原文为 PDF</p>
+      <p>先在大量未标注文本上自回归预训练，再针对具体任务有监督地微调。关注同一个主干网络怎样适应不同任务。</p>
+      <ul>
+      <li><strong>先读</strong> 第 3.1、3.2 节与图 1。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1AF411b7xQ/">李沐 · GPT 系列精读</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=t70Bl3w7bxY">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 预训练与下游微调分别从哪里得到目标标签？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>预训练用原文的后续词元。下游微调用任务标签或示范目标。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-06"><span>06</span> BERT <small>2018</small></h3>
+      <p><a href="https://arxiv.org/abs/1810.04805">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</a> · Devlin 等 · <a href="https://arxiv.org/pdf/1810.04805">打开原文 PDF</a></p>
+      <p>遮住输入中的部分词元，利用左右两侧信息预测缺失内容。与 GPT 对读，分清双向完形填空和从左往右续写。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1 与第 3.1 节。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1PL411M7eQ/">李沐 · BERT 逐段精读</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=ULD3uIb2MHQ">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 补全“冰块 [空] 化了”时，右侧的“化了”能否参与预测？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>BERT 可读到“化了”。按因果规则预测缺失位置时只能使用左侧前文。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-07"><span>07</span> GPT-3 <small>2020</small></h3>
+      <p><a href="https://arxiv.org/abs/2005.14165">Language Models are Few-Shot Learners</a> · Brown 等 · <a href="https://arxiv.org/pdf/2005.14165">打开原文 PDF</a></p>
+      <p>把几条示范放进提示，模型能在不更新参数的情况下适应任务。图 2.1 对比了零样本、单样本、少样本与微调。</p>
+      <ul>
+      <li><strong>先读</strong> 图 2.1 与第 2 节开头。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=-lnHHWRCDGk&amp;t=890s">Chris Potts · 上下文学习</a> 专题 / 英文，从 14:50 看到 18:35。</li>
+      <li><strong>读后自测</strong> 提示里多给两个示例，是否发生了反向传播？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>普通少样本提示只改变输入，模型权重保持不变。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-08"><span>08</span> Chinchilla <small>2022</small></h3>
+      <p><a href="https://arxiv.org/abs/2203.15556">Training Compute-Optimal Large Language Models</a> · Hoffmann 等 · <a href="https://arxiv.org/pdf/2203.15556">打开原文 PDF</a></p>
+      <p>在固定训练计算量下，研究参数量和训练词元数如何分配。论文里的经验比例依赖实验设定，推理成本也会改变实际选择。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1、图 3 与第 3.4 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=VlA_jt_3Qc4&amp;t=994s">Stanford CME295 · 缩放规律</a> 专题 / 英文，从 16:34 看到 24:49。</li>
+      <li><strong>读后自测</strong> 计算预算不变，扩大模型时通常得牺牲什么？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>在稠密模型的其他条件相近时，通常要减少看过的训练词元总数。</p>
+      </details>
+      <h2 id="ai-group-3">数据、算力与高效实现</h2>
+      <h3 class="ai-paper-title" id="ai-paper-09"><span>09</span> Llama 3 <small>2024</small></h3>
+      <p><a href="https://arxiv.org/abs/2407.21783">The Llama 3 Herd of Models</a> · Meta Llama 团队 · <a href="https://arxiv.org/pdf/2407.21783">打开原文 PDF</a></p>
+      <p>把去重、过滤、语料配比和架构选择放在一起看。训练前写下数据来源与划分规则，避免把测试内容混进训练集。</p>
+      <ul>
+      <li><strong>先读</strong> 第 3.1、3.2 节与表 3。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1u142187S5/">李沐 · Llama 3.1 预训练数据</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=wXFr3zIE8FM">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 先切重叠窗口再随机划分，为什么可能高估验证效果？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>相邻窗口可能含有大段相同文字，导致验证集与训练集高度重叠。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-10"><span>10</span> FlashAttention <small>2022</small></h3>
+      <p><a href="https://arxiv.org/abs/2205.14135">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a> · Dao 等 · <a href="https://arxiv.org/pdf/2205.14135">打开原文 PDF</a></p>
+      <p>用分块计算和重计算减少显存读写，避免在高带宽显存中反复读写完整注意力矩阵。标准稠密注意力的计算量仍随长度平方增长。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1 与第 3.1 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=gMOAud7hZg4">Tri Dao · FlashAttention</a> 作者报告 / 英文。</li>
+      <li><strong>读后自测</strong> 即使乘加运算没有明显减少，为什么实际运行可能更快？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>显存与片上存储之间的数据传输更少，处理器等待数据的时间可能缩短。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-11"><span>11</span> DeepSeek-V3 <small>2024</small></h3>
+      <p><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 Technical Report</a> · DeepSeek-AI · <a href="https://arxiv.org/pdf/2412.19437">打开原文 PDF</a></p>
+      <p>混合专家通过路由选用部分专家。报告中的模型有 6710 亿个参数，每个词元激活约 370 亿个。多头潜在注意力另行压缩推理缓存。</p>
+      <ul>
+      <li><strong>先读</strong> 第 2.1.1 与 2.1.2 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=LPv1KfUXLCo">Stanford CS336 · 混合专家</a> 专题 / 英文。</li>
+      <li><strong>读后自测</strong> 路由只选部分专家，为什么模型仍要存放其他专家的权重？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>另一个词元可能走另一条路由，需要在系统内保存全部可选专家。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-12"><span>12</span> LoRA <small>2021</small></h3>
+      <p><a href="https://arxiv.org/abs/2106.09685">LoRA: Low-Rank Adaptation of Large Language Models</a> · Hu 等 · <a href="https://arxiv.org/pdf/2106.09685">打开原文 PDF</a></p>
+      <p>冻结原始权重，用两个较小矩阵的乘积表示权重增量。可训练参数变少，原模型仍参与前向计算。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1 与第 4 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=R3jZVKUlSjA">台大陳縕儂 · 参数高效微调</a> 专题 / 中文。</li>
+      <li><strong>读后自测</strong> 对 1024 × 1024 的矩阵使用秩 8，新增多少个参数？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>不计偏置和缩放系数，两个矩阵共 1024 × 8 + 8 × 1024 = 16,384 个参数。</p>
+      </details>
+      <h2 id="ai-group-4">对齐与推理能力</h2>
+      <h3 class="ai-paper-title" id="ai-paper-13"><span>13</span> InstructGPT <small>2022</small></h3>
+      <p><a href="https://arxiv.org/abs/2203.02155">Training language models to follow instructions with human feedback</a> · Ouyang 等 · <a href="https://arxiv.org/pdf/2203.02155">打开原文 PDF</a></p>
+      <p>把示范回答、人工排序和策略优化分开理解。先模仿好回答，再学习偏好并据此优化。这个流程展示了对话助手的一种训练方法。</p>
+      <ul>
+      <li><strong>先读</strong> 图 2 与第 3.1 节。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1hd4y187CR/">李沐 · InstructGPT 论文精读</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=zfIGAwD1jOQ">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 示范数据和偏好数据各长什么样，分别训练什么？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>示范是提示与理想回答，用于 SFT。排序是同题下的多个回答及偏好，用于学习奖励。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-14"><span>14</span> DPO <small>2023</small></h3>
+      <p><a href="https://arxiv.org/abs/2305.18290">Direct Preference Optimization: Your Language Model is Secretly a Reward Model</a> · Rafailov 等 · <a href="https://arxiv.org/pdf/2305.18290">打开原文 PDF</a></p>
+      <p>对同一提示的优选与落选回答，直接优化相对参考模型的偏好差距。标准 DPO 省去单独拟合奖励模型和在线强化学习的步骤。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1 与第 4 节。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=PmW_TMQ3l0I&amp;t=5387s">Stanford CME295 · DPO</a> 专题 / 英文，从 01:29:47 开始。</li>
+      <li><strong>读后自测</strong> 为什么选择对里要保留质量较差的回答？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>标准 DPO 需要同一提示下的优选与落选回答，以比较相对参考模型的偏好差距。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-15"><span>15</span> 思维链提示 CoT <small>2022</small></h3>
+      <p><a href="https://arxiv.org/abs/2201.11903">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</a> · Wei 等 · <a href="https://arxiv.org/pdf/2201.11903">打开原文 PDF</a></p>
+      <p>在提示示例里给出中间解题步骤，研究它在部分多步任务上的效果。需要独立验证结论，流畅的解释也可能有错。</p>
+      <ul>
+      <li><strong>先读</strong> 图 1、第 2 节与第 3.3 节。</li>
+      <li><strong>视频</strong> <a href="https://www.bilibili.com/video/BV1t8411e7Ug/">李沐 · 思维链论文与代码</a> 精读 / 中文 · <a href="https://www.youtube.com/watch?v=H4J59iG3t5o">YouTube 同课</a>。</li>
+      <li><strong>读后自测</strong> 只改示例的写法，怎样公平评估它是否改善解题效果？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>固定评测题、模型和解码设置，比较正确率与实际消耗，记录新增和纠正的错误。</p>
+      </details>
+      <h3 class="ai-paper-title" id="ai-paper-16"><span>16</span> DeepSeek-R1 <small>2025</small></h3>
+      <p><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</a> · DeepSeek-AI · <a href="https://arxiv.org/pdf/2501.12948">打开原文 PDF</a></p>
+      <p>区分从基座模型直接开展强化学习的 R1-Zero，与引入冷启动示范、多阶段训练的 R1。可检验结果能为数学、代码等任务提供奖励。</p>
+      <ul>
+      <li><strong>先读</strong> 摘要、R1-Zero 奖励设计与 R1 训练流程。</li>
+      <li><strong>视频</strong> <a href="https://www.youtube.com/watch?v=bJFtcwLSNxI">李宏毅 · DeepSeek-R1 的推理训练</a> 专题 / 中文。</li>
+      <li><strong>读后自测</strong> 训练时用正确性奖励和推理时多生成一些词元，有何差别？</li>
+      </ul>
+      <details>
+      <summary>核对答案</summary>
+      <p>奖励参与参数更新。单纯延长生成只会改变上下文与推理成本。</p>
+      </details>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-guide-05">← 视频推荐</a><a href="#ai-guide-07">术语速查 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="按主题查阅"><p>按主题查阅</p><a href="#ai-group-1">语言建模与网络基础</a>
+      <a href="#ai-group-2">从预训练到规模化</a>
+      <a href="#ai-group-3">数据、算力与高效实现</a>
+      <a href="#ai-group-4">对齐与推理能力</a>
+      <a href="#ai-guide-07">07 关键词速查</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-glossary" tabindex="-1" aria-label="40 组大模型训练关键词">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">随堂自测 <span>4 组 · 40 题</span></p><h1>40 组大模型训练关键词</h1></header>
+            <details class="ai-mini-nav"><summary>本页目录</summary><nav aria-label="章节导航"><a href="#ai-terms-01">第 1–2 周 文字、概率、误差</a>
+      <a href="#ai-terms-02">第 2–4 周 从一个数到一批序列</a>
+      <a href="#ai-terms-03">第 5–7 周 解码器与生成</a>
+      <a href="#ai-terms-04">第 7–12 周 真实训练、评估与交付</a>
+      <a href="#ai-terms-05">进阶时再查</a></nav></details>
+            <div class="ai-prose">
+      <p>先读粗体词，遇到问题再用英文关键词检索。用浏览器的页面查找功能搜索中英文都可以。先用自己的例子回答自测题，再展开每组答案。</p>
+      <p><strong>先画通一条路径。</strong> 文本 → token 编号 → 向量与位置 → 多层因果注意力和前馈网络 → 每个候选 token 的分数。训练时用真实下一个 token 计算损失并更新参数。生成时用末位置的分数选出一个 token，接回前文再算一次。</p>
+      <h2 id="ai-terms-01">第 1–2 周　文字、概率、误差</h2>
+      <div aria-label="表格，中文与英文、需要理解的事、自测" class="ai-table ai-term-table" role="region"><table>
+      <thead>
+      <tr>
+      <th scope="col">中文与英文</th>
+      <th scope="col">需要理解的事</th>
+      <th scope="col">自测</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>词元 Token</strong></td>
+      <td>模型读写的基本单位。本实验一个汉字或标点占一个 token，其他分词器的切法可能不同</td>
+      <td>“冰块融化了。”在实验中有几个 token？</td>
+      </tr>
+      <tr>
+      <td>词表 Vocabulary</td>
+      <td>token 和整数编号的对应关系，大小记作 V</td>
+      <td>两次运行的字表顺序不同，加载旧权重会怎样？</td>
+      </tr>
+      <tr>
+      <td><strong>条件概率 Conditional probability</strong></td>
+      <td>给定特定前文，某个字接下来出现的概率</td>
+      <td>“慢慢”后出现“融”的频率与“融”的全局频率有何不同？</td>
+      </tr>
+      <tr>
+      <td>二元与多元模型 Bigram / N-gram</td>
+      <td>n 元模型通常用前 n−1 个 token 预测下一个</td>
+      <td>看最后六个字属于几元模型？</td>
+      </tr>
+      <tr>
+      <td><strong>下一词元预测 Next-token prediction</strong></td>
+      <td>让每个输入位置与下一个词元配对，也称自监督学习的一种</td>
+      <td>“冰块慢慢”能组成几组相邻预测？</td>
+      </tr>
+      <tr>
+      <td>原始分数 Logits</td>
+      <td>每个候选对应一个实数，负值也合法</td>
+      <td>40 字词表里，每个位置要输出几个分数？</td>
+      </tr>
+      <tr>
+      <td><strong>归一化指数函数 Softmax</strong></td>
+      <td>对分数取指数并除以指数之和，得到概率</td>
+      <td>把所有分数同时加 100，概率会变吗？</td>
+      </tr>
+      <tr>
+      <td><strong>交叉熵 Cross-entropy / 负对数似然 NLL</strong></td>
+      <td>单个确定标签的交叉熵为正确类别概率的负对数。自然对数下越小越好</td>
+      <td>正确概率从 0.1 变成 0.9，损失怎么变？</td>
+      </tr>
+      <tr>
+      <td>导数与链式法则 Derivative / Chain rule</td>
+      <td>参数的小变化通过中间变量影响最终损失</td>
+      <td>若 <code>a=2w</code>、<code>L=a²</code>，在 <code>w=1</code> 时导数是多少？</td>
+      </tr>
+      <tr>
+      <td><strong>梯度下降 Gradient descent / Learning rate</strong></td>
+      <td>用学习率控制沿负梯度方向更新的距离</td>
+      <td>梯度为负，参数下一步增大还是减小？</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <details>
+      <summary>核对这 10 题的答案</summary>
+      <ol>
+      <li><strong>6 个</strong>。这次逐字编码，句号也占一个位置。</li>
+      <li>同一个编号会指到不同字符。输入查错向量，生成时也可能把正确编号翻译错。应将字表与权重一起保存。</li>
+      <li>前者以“慢慢”后有下一个字的位置数为分母，后者以所有字符的个数为分母。十句冰块文本中八句接“融”时，分别是 <code>8/10</code> 和 <code>8/180</code>。</li>
+      <li><strong>七元</strong>。算上要预测的那个字，一共七个。</li>
+      <li><strong>3 组</strong>。相邻字对为“冰→块、块→慢、慢→慢”。用完整前缀时第三组输入为“冰块慢”。</li>
+      <li><strong>40 个</strong>。每个候选字一个分数。</li>
+      <li>数学上不变。分子和分母同乘了一个常数。实现中先减最大值可以避免指数溢出。</li>
+      <li>从 <code>−ln(0.1) ≈ 2.303</code> 降到 <code>−ln(0.9) ≈ 0.105</code>。</li>
+      <li><strong>8</strong>。代入得 <code>L=4w²</code>，对 w 求导为 <code>8w</code>。</li>
+      <li>普通梯度下降使用正学习率时，减去一个负数，参数增大。</li>
+      </ol>
+      </details>
+      <h2 id="ai-terms-02">第 2–4 周　从一个数到一批序列</h2>
+      <div aria-label="表格，中文与英文、需要理解的事、自测" class="ai-table ai-term-table" role="region"><table>
+      <thead>
+      <tr>
+      <th scope="col">中文与英文</th>
+      <th scope="col">需要理解的事</th>
+      <th scope="col">自测</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>反向传播 Backpropagation / 自动微分 Autograd</strong></td>
+      <td>沿计算图反向应用链式法则。框架可自动求出参数梯度</td>
+      <td><code>loss.backward()</code> 后、<code>opt.step()</code> 前，参数值变了吗？</td>
+      </tr>
+      <tr>
+      <td>梯度检查 Gradient check</td>
+      <td>用中心差分近似导数，和反传的结果比较</td>
+      <td>为什么检查前应固定随机性？</td>
+      </tr>
+      <tr>
+      <td><strong>张量形状 Tensor shape</strong></td>
+      <td>B 批量、T 序列长度、C 向量宽度、V 词表大小、H 注意力头数</td>
+      <td>从 <code>[B,T]</code> 到 <code>[B,T,V]</code>，哪一维是类别？</td>
+      </tr>
+      <tr>
+      <td>矩阵乘法 Matrix multiplication</td>
+      <td><code>[m,n] @ [n,p]</code> 得到 <code>[m,p]</code></td>
+      <td>两个 <code>[T,d]</code> 矩阵，怎样得到位置间的 <code>[T,T]</code> 分数？</td>
+      </tr>
+      <tr>
+      <td>广播 Broadcasting</td>
+      <td>兼容形状的维度可在逐元素运算中自动对齐</td>
+      <td>为什么 <code>[T,C]</code> 的位置向量能加到 <code>[B,T,C]</code>？</td>
+      </tr>
+      <tr>
+      <td><strong>嵌入 Embedding</strong></td>
+      <td>通过整数 ID 从可训练矩阵取出一行向量</td>
+      <td>V=40、C=32 时，嵌入表有几个参数？</td>
+      </tr>
+      <tr>
+      <td>小批量 Mini-batch / Step / Epoch</td>
+      <td>一批样本、一次参数更新、遍历一次数据是三种不同计量</td>
+      <td>有放回抽样 4 次、每批 32 句，能保证看完 96 句吗？</td>
+      </tr>
+      <tr>
+      <td>教师强制 Teacher forcing</td>
+      <td>训练时用真实前缀预测下一字。自由生成时读自己已生成的字</td>
+      <td>训练为何可并行计算多个位置的损失？</td>
+      </tr>
+      <tr>
+      <td>多层感知机 MLP / Activation</td>
+      <td>线性变换之间引入非线性，组合多个输入的特征</td>
+      <td>连续两层线性变换中间没有激活，会怎样？</td>
+      </tr>
+      <tr>
+      <td>上下文窗口 Context window</td>
+      <td>一次预测最多能直接读取的前文范围</td>
+      <td>颜色实验中只看最后六个字为什么不够？</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <details>
+      <summary>核对这 10 题的答案</summary>
+      <ol>
+      <li>在普通 PyTorch 训练循环中，反传累积梯度，参数值一般要到优化器更新时才变。</li>
+      <li>两次函数值的差应该只来自参数扰动。若随机掩码或输入也变了，差分就混入了其他因素。</li>
+      <li>最后一维 V。使用 PyTorch 交叉熵时，可以把前两维合并成 <code>[B×T,V]</code>，目标展成 <code>[B×T]</code>。</li>
+      <li><code>Q @ K.T</code>，即 <code>[T,d] @ [d,T]</code>。有批量和头维度时只转置最后两个维度。</li>
+      <li>右侧 T、C 对齐。缺少的批量维按 1 处理，于是每条序列都加上同一份位置向量。</li>
+      <li><strong>1,280 个</strong>，即 40 行乘 32 列。</li>
+      <li>不能。128 次抽取允许重复，同一句可能多次出现，另一些句子仍没见过。</li>
+      <li>训练时整条真实序列都已知，遮罩保证每个位置只使用合法前缀，所以能同时算各个位置。生成时未来的输入还不存在。</li>
+      <li>两次仿射变换可以合并为一次。没有非线性就无法靠这种堆叠增加表达能力。</li>
+      <li>最后六个字都是“，里面的球是”，不包含颜色信息，四种颜色无法只靠这六个字区分。</li>
+      </ol>
+      </details>
+      <h2 id="ai-terms-03">第 5–7 周　解码器与生成</h2>
+      <div aria-label="表格，中文与英文、需要理解的事、自测" class="ai-table ai-term-table" role="region"><table>
+      <thead>
+      <tr>
+      <th scope="col">中文与英文</th>
+      <th scope="col">需要理解的事</th>
+      <th scope="col">自测</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>自注意力 Self-attention</strong></td>
+      <td>序列中的每个位置根据内容加权汇总可见位置的信息</td>
+      <td>末尾“是”要预测球的颜色，哪个较早的字有用？</td>
+      </tr>
+      <tr>
+      <td><strong>查询、键、值 Query / Key / Value</strong></td>
+      <td>Q 和 K 决定匹配分数，V 是被加权汇总的信息</td>
+      <td>只改变 V，当前层注意力权重本身会变吗？</td>
+      </tr>
+      <tr>
+      <td>缩放点积 Scaled dot-product</td>
+      <td>将 Q 与 K 的点积除以每头维度的平方根，控制分数尺度</td>
+      <td>宽度 32、4 头时，缩放分母是多少？</td>
+      </tr>
+      <tr>
+      <td><strong>因果遮罩 Causal mask</strong></td>
+      <td>当前行可看到自身和更早的位置，未来位置在 softmax 前被屏蔽</td>
+      <td>把未来分数改成 0，为什么仍可能泄漏？</td>
+      </tr>
+      <tr>
+      <td>多头注意力 Multi-head attention</td>
+      <td>不同头使用各自的投影和权重，结果拼接再投影</td>
+      <td>4 头、序列长 15，每条样本有几个注意力分数？</td>
+      </tr>
+      <tr>
+      <td>位置嵌入 Positional embedding</td>
+      <td>为相同 token 的不同位置提供位置特征</td>
+      <td>学习式位置表有 15 行，输入 16 个位置会怎样？</td>
+      </tr>
+      <tr>
+      <td>残差连接 Residual connection</td>
+      <td>将子层输出加回输入，为信息和梯度保留直接路径</td>
+      <td><code>x + f(x)</code> 要满足什么形状关系？</td>
+      </tr>
+      <tr>
+      <td>层归一化 LayerNorm / Pre-LN</td>
+      <td>对每个位置的特征维做归一化。Pre-LN 把它放在子层之前</td>
+      <td>归一化时是否需要同一批的其他句子？</td>
+      </tr>
+      <tr>
+      <td>前馈网络 Feed-forward network / FFN</td>
+      <td>在每个位置独立应用同一组非线性变换</td>
+      <td>FFN 自己能从其他位置读取信息吗？</td>
+      </tr>
+      <tr>
+      <td><strong>自回归生成 Autoregressive generation / Decoder-only GPT</strong></td>
+      <td>因果解码器根据已有前文预测下一个 token，再将其作为新输入</td>
+      <td>续写三个字，朴素生成循环调用几次模型？</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <details>
+      <summary>核对这 10 题的答案</summary>
+      <ol>
+      <li>开头“红球”或“蓝球”中的<strong>颜色字</strong>。改变这个字会改变目标答案。</li>
+      <li>固定 Q、K 和遮罩，只改 V 不改变本头本次计算的权重，但会改变加权汇总值。</li>
+      <li>每头宽度为 <code>32/4=8</code>，分母为 <code>√8≈2.828</code>。</li>
+      <li><code>exp(0)=1</code>，softmax 之后未来位置可能分到正权重。对不允许的位置在 softmax 前填负无穷。</li>
+      <li><strong>900 个原始分数</strong>，即 <code>4×15×15</code>。含对角线的因果遮罩每头保留 120 个，一共 480 个可见位置对。</li>
+      <li>只有 0–14 的索引。按原顺序取第 16 个位置会越界。生成时可保留末尾 15 个 token，重新从 0 编排位置。</li>
+      <li>标准残差块的两个分支输出同形状，例如 <code>[B,T,C]</code>。即便某些维度能广播，也要防止无意的广播。</li>
+      <li>不需要。这里每个位置按自己的 C 维特征计算均值和方差。</li>
+      <li>不能。普通逐位置 FFN 处理已经汇总的特征，跨位置读取发生在注意力子层中。</li>
+      <li><strong>3 次</strong>。朴素循环每次预测一个新字，本实验末尾的句号也要生成。</li>
+      </ol>
+      </details>
+      <h2 id="ai-terms-04">第 7–12 周　真实训练、评估与交付</h2>
+      <div aria-label="表格，中文与英文、需要理解的事、自测" class="ai-table ai-term-table" role="region"><table>
+      <thead>
+      <tr>
+      <th scope="col">中文与英文</th>
+      <th scope="col">需要理解的事</th>
+      <th scope="col">自测</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>预训练 Pretraining</strong></td>
+      <td>从随机参数出发，在文本上学习预测规律。本项目用小规模语料练习这个过程</td>
+      <td>原始文本没有人工问答标注，训练标签从何而来？</td>
+      </tr>
+      <tr>
+      <td>分词器 Tokenizer / BPE / OOV</td>
+      <td>分词器在文本与 ID 序列间转换。BPE 反复合并高频相邻单元。OOV 指词表外单元</td>
+      <td>为什么只在训练集上学习字表和合并规则？</td>
+      </tr>
+      <tr>
+      <td><strong>数据泄漏 Data leakage / Deduplication</strong></td>
+      <td>验证或测试信息进入训练会让结果虚高。去重和按文档划分可降低风险</td>
+      <td>先切重叠窗口再随机划分有什么问题？</td>
+      </tr>
+      <tr>
+      <td><strong>过拟合 Overfitting / Generalization</strong></td>
+      <td>模型越来越适合训练数据，但对未见数据的表现可能变差</td>
+      <td>训练损失下降、验证损失持续上升，该保留哪个检查点？</td>
+      </tr>
+      <tr>
+      <td>优化器 Optimizer / AdamW</td>
+      <td>用梯度的一阶矩、二阶矩估计调节更新，权重衰减与梯度更新解耦</td>
+      <td>恢复训练只加载模型权重，AdamW 丢了什么？</td>
+      </tr>
+      <tr>
+      <td>梯度裁剪 Gradient clipping / Warmup</td>
+      <td>裁剪限制过大的梯度范数。预热让训练初期的学习率逐步升高</td>
+      <td>两者分别处理哪一类问题？</td>
+      </tr>
+      <tr>
+      <td><strong>困惑度 Perplexity / PPL</strong></td>
+      <td>自然对数下，PPL 等于平均每 token 负对数似然的指数</td>
+      <td>用不同分词器得到的 PPL 为什么不宜直接比较？</td>
+      </tr>
+      <tr>
+      <td>贪心与采样 Greedy decoding / Temperature / Top-k</td>
+      <td>贪心取最高分。温度调整分布尖锐度。Top-k 只在前 k 个候选中采样</td>
+      <td>固定权重，提高温度会改动参数吗？</td>
+      </tr>
+      <tr>
+      <td><strong>检查点 Checkpoint / Reproducibility</strong></td>
+      <td>推理需权重、结构和字表。精确续训还需优化器、随机状态、采样进度等</td>
+      <td>怎样验证重启后下一步与连续运行一致？</td>
+      </tr>
+      <tr>
+      <td>对照与消融 Controlled experiment / Ablation</td>
+      <td>固定其他条件只改变一个因素。消融常指移除某个组件并观察变化</td>
+      <td>同时增加层数和训练步数，能把收益归因于层数吗？</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <details>
+      <summary>核对这 10 题的答案</summary>
+      <ol>
+      <li>来自同一段原文的下一个 token。输入与目标序列错开一位。</li>
+      <li>否则提前使用了验证或测试文本的词汇统计，评估结果容易受污染。未知字要有明确回退办法。</li>
+      <li>高度重叠的片段可能落进不同集合。先按完整文档划分，再各自切窗。</li>
+      <li>以预先确定的验证指标选权重。若指标是验证损失，保留最低点。测试集留到配置冻结后。</li>
+      <li>至少丢失梯度的一阶与二阶矩估计和对应的步数。要复现后续的更新，还需还原其他训练状态。</li>
+      <li>裁剪处理过大的梯度，预热控制早期更新步长。两者都不能修正标签错位或数据泄漏。</li>
+      <li>不同切分改变了预测任务和分母。一段文字切成更少的 token，单个 token 可能更难猜。</li>
+      <li>不会。正温度下用分数除以温度再取 softmax，温度越高分布通常越平。贪心选最大值时排序不变。</li>
+      <li>固定种子，比较连续跑 100 步和中途重启的版本。先比第 51 步输入、学习率和损失，再比最终参数与输出，允许合理浮点误差。</li>
+      <li>不能，两个因素同时变化。用相同语料与 token 预算只改层数，或者分别做两组对照。</li>
+      </ol>
+      </details>
+      <h2 id="ai-terms-05">进阶时再查</h2>
+      <ul>
+      <li><strong>模型结构</strong>　RoPE、RMSNorm、SwiGLU、权重共享（weight tying）、分组查询注意力（GQA）。</li>
+      <li><strong>训练系统</strong>　混合精度（mixed precision）、梯度累积、FlashAttention、DDP、FSDP、scaling laws。</li>
+      <li><strong>推理与后训练</strong>　KV cache、量化（quantization）、监督微调（SFT）、LoRA、DPO。检索增强生成（RAG）适合把外部资料放进上下文，可以单独研究。</li>
+      </ul>
+      <p>核对实现时可查 <a href="https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html">PyTorch 交叉熵</a>、<a href="https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html">AdamW</a>、<a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a> 和 <a href="https://huggingface.co/docs/transformers/perplexity">Hugging Face 困惑度</a>。</p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-guide-07">← 术语速查</a><a href="#ai-notes">实验记录 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="本页目录"><p>本页目录</p><a href="#ai-terms-01">第 1–2 周 文字、概率、误差</a>
+      <a href="#ai-terms-02">第 2–4 周 从一个数到一批序列</a>
+      <a href="#ai-terms-03">第 5–7 周 解码器与生成</a>
+      <a href="#ai-terms-04">第 7–12 周 真实训练、评估与交付</a>
+      <a href="#ai-terms-05">进阶时再查</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-labs" tabindex="-1" aria-label="实验怎么跑">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">动手实验 <span>Python · CPU</span></p><h1>实验怎么跑</h1><div class="ai-actions"><a class="ai-cta" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a><a class="ai-link" href="https://github.com/qianhaoq/qianhao-ai-site/tree/main/course/lab">浏览源码 ↗</a></div></header>
+            <details class="ai-mini-nav"><summary>本页目录</summary><nav aria-label="章节导航"><a href="#ai-lab-01">复现网页上的三个演示</a>
+      <a href="#ai-lab-02">先看两个数字怎样改变</a>
+      <a href="#ai-lab-03">再看共享参数的 GPT 怎样学习</a></nav></details>
+            <div class="ai-prose">
+      <p>解压后，在包含 <code>lab</code> 文件夹的目录打开终端，执行下面的命令。第一课不需要装第三方包。运行小 GPT 时，<code>uv</code> 首次可能联网获取 Python、PyTorch 和 NumPy。三个 GPT 实验都使用本地 CPU 与自造文本，从随机参数开始，不下载预训练权重。</p>
+      <p>先安装 Python 3。运行 GPT 实验前，按 <a href="https://docs.astral.sh/uv/getting-started/installation/">uv 安装说明</a> 准备好 <code>uv</code>。</p>
+      <h2 id="ai-lab-01">复现网页上的三个演示</h2>
+      <p><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/next_token.py">next_token.py</a> 用 12 条短句训练一个单层、单头的 Transformer。词表中有 13 个词元，向量宽度为 8，一共 760 个可训练参数。每种动物有四条句子，其中三条接同一种食物，第四条换一种。试着预测把“小猫”换成“熊猫”后，什么最可能排第一。</p>
+      <pre tabindex="0"><code class="language-sh">uv run --python 3.12 lab/next_token.py
+</code></pre>
+      <p>脚本从随机参数出发，打印不同步数的平均交叉熵和“鱼”的概率，再比较三种前文，最后逐步生成一句话。把 <code>for alternative in (0, 0, 0, 1)</code> 改成 <code>for alternative in (0, 1, 1, 1)</code>，重新训练，观察哪一种食物上升到第一名。</p>
+      <h2 id="ai-lab-02">先看两个数字怎样改变</h2>
+      <p><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/lesson01.py">lesson01.py</a> 只保留“融、变”两个候选，学习率为 1。所有命令都重新初始化，观察第二个“慢”之后的位置。</p>
+      <pre tabindex="0"><code class="language-sh">python3 lab/lesson01.py --melt 8 --steps 1
+python3 lab/lesson01.py --melt 8 --steps 20
+python3 lab/lesson01.py --melt 2 --steps 1
+</code></pre>
+      <p><code>--melt</code> 在 1 到 9 之间，表示十句中有几句接“融化了。”。<code>--steps</code> 指参数更新次数，第 0 行是训练之前的状态。观察右侧梯度，解释下一步的分数变化。</p>
+      <p><strong>可选的三道自测</strong>　运行 <code>python3 lab/quiz01.py</code>，输入 A、B 或 C。每题即时反馈，答完三题才在<a href="#ai-progress">学习进度</a>末尾追加一条本地记录。按 q 或中断会退出，不写成绩。每周验收单独记录。</p>
+      <h2 id="ai-lab-03">再看共享参数的 GPT 怎样学习</h2>
+      <p><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/ice_gpt.py">ice_gpt.py</a> 对十条完整文本的所有下一字位置计算损失。两层、四头、宽度 32。留意全句损失和第二个“慢”所在位置的损失，它们有不同分母。</p>
+      <pre tabindex="0"><code class="language-sh">uv run --python 3.12 lab/ice_gpt.py --melt 8
+uv run --python 3.12 lab/ice_gpt.py --melt 5
+uv run --python 3.12 lab/ice_gpt.py --melt 2
+</code></pre>
+      <p><a href="https://github.com/qianhaoq/qianhao-ai-site/blob/main/course/lab/recall_colors.py">recall_colors.py</a> 复用上面的 GPT 架构。仅改变测试时人名的位置，比较原句式和改写后的命中数。可选用 <code>--seed 7</code> 或 <code>--seed 123</code> 重跑。</p>
+      <pre tabindex="0"><code class="language-sh">uv run --python 3.12 lab/recall_colors.py
+</code></pre>
+      <p>冰块和颜色实验只打印训练和评估结果，不会保存模型。完整说明和对照数据见<a href="#ai-guide-03">综合讲义第 03 节</a>。第 7 周练习自己实现训练和保存。</p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-lesson-01">← 第一课</a><a href="#ai-notes">实验记录 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="本页目录"><p>本页目录</p><a href="#ai-lab-01">复现网页上的三个演示</a>
+      <a href="#ai-lab-02">先看两个数字怎样改变</a>
+      <a href="#ai-lab-03">再看共享参数的 GPT 怎样学习</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-notes" tabindex="-1" aria-label="实验记录模板">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">实验与复盘</p><h1>实验记录模板</h1><p>下载学习包，打开「实验记录.md」填写副本。</p><div class="ai-actions"><a class="ai-cta" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></div></header>
+            <details class="ai-mini-nav"><summary>本页目录</summary><nav aria-label="章节导航"><a href="#ai-report-01">开跑之前</a>
+      <a href="#ai-report-02">结果</a>
+      <a href="#ai-report-03">别人如何复现</a>
+      <a href="#ai-report-04">判断与下一步</a></nav></details>
+            <div class="ai-prose">
+      <p>每次复制一份，文件名可用 <code>周次-实验名.md</code>。第 1 周只填假设、结果和解释。第 7 周之后增加复现信息。</p>
+      <h2 id="ai-report-01">开跑之前</h2>
+      <ul>
+      <li>我想回答的问题　____</li>
+      <li>我预计会看到什么，为什么　____</li>
+      <li>我只改变的因素　____</li>
+      <li>保持一致的数据、输入、训练预算和评分方式　____</li>
+      <li>什么结果会推翻我的猜测　____</li>
+      </ul>
+      <h2 id="ai-report-02">结果</h2>
+      <div aria-label="表格，运行、改动、已训练 token 数、训练损失、验证损失、指定位置命中数 / 总数、耗时" class="ai-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">运行</th>
+      <th scope="col">改动</th>
+      <th scope="col">已训练 token 数</th>
+      <th scope="col">训练损失</th>
+      <th scope="col">验证损失</th>
+      <th scope="col">指定位置命中数 / 总数</th>
+      <th scope="col">耗时</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>A · 基线</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>B · 对照</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>记录损失统计了哪些位置、采用何种分词器，缺项填“未测”。开发阶段保留测试集，等配置冻结后再单独记录最终结果。</p>
+      <div aria-label="表格，固定前缀、A 续写、B 续写、哪个现象值得解释" class="ai-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">固定前缀</th>
+      <th scope="col">A 续写</th>
+      <th scope="col">B 续写</th>
+      <th scope="col">哪个现象值得解释</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>1</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>2</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>3</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>4</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>5</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2 id="ai-report-03">别人如何复现</h2>
+      <ul>
+      <li>代码版本、Python 与 PyTorch 版本、使用的设备、随机种子　____</li>
+      <li>语料版本、来源、可用范围、去重方式、训练和验证分界、字表　____</li>
+      <li>层数、头数、宽度、上下文长度、参数量、批量大小　____</li>
+      <li>优化器、学习率、更新步数、权重文件、解码方式　____</li>
+      <li>训练与加载命令　____</li>
+      </ul>
+      <h2 id="ai-report-04">判断与下一步</h2>
+      <ol>
+      <li>结果支持了什么？哪项证据最有用？</li>
+      <li>什么结论还缺少证据？至少列两个失败样例或边界条件。</li>
+      <li>如果只允许再跑一次，我会改什么，为什么？</li>
+      </ol>
+      <p><strong>最后一周补充</strong>　冻结配置后记录正式测试集上的同口径基线、模型指标、实际生成样例与局限。给自己的模型写一句适用范围。</p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-labs">← 实验</a><a href="#ai-project">结课清单 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-toc" aria-label="本页目录"><p>本页目录</p><a href="#ai-report-01">开跑之前</a>
+      <a href="#ai-report-02">结果</a>
+      <a href="#ai-report-03">别人如何复现</a>
+      <a href="#ai-report-04">判断与下一步</a></nav><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
+
+      <article class="ai-page ai-reading wrap" id="ai-progress" tabindex="-1" aria-label="每周学习进度">
+        <nav class="ai-crumbs" aria-label="课程导航"><a href="#ai-plan">← AI 学习计划</a><a href="#ai-weeks">12 周路线</a><a href="#ai-library">讲义与练习</a><a href="#ai-labs">实验</a></nav>
+        <div class="ai-reading-grid">
+          <div class="ai-chapter">
+            <header class="ai-title"><p class="ai-kicker">个人练习</p><h1>每周学习进度</h1><p>网页展示空白样表。下载后在本地编辑「学习进度.md」，学习记录只保留在你的电脑上。</p><div class="ai-actions"><a class="ai-cta" href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></div></header>
+            <div class="ai-prose">
+      <p>把这张空表留在自己的电脑上。完成每周验收后，写下能复查的一次计算、文件名或实验结果，再留一个下次能接着做的问题。</p>
+      <div aria-label="表格，周次、主题、完成日期、验收证据、下一个问题" class="ai-table" role="region" tabindex="0"><table>
+      <thead>
+      <tr>
+      <th scope="col">周次</th>
+      <th scope="col">主题</th>
+      <th scope="col">完成日期</th>
+      <th scope="col">验收证据</th>
+      <th scope="col">下一个问题</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>01</td>
+      <td>模型究竟在学什么</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>02</td>
+      <td>损失如何改变一个参数</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>03</td>
+      <td>一次输入一批句子</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>04</td>
+      <td>多读几个字能改善预测吗</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>05</td>
+      <td>注意力如何读前文</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>06</td>
+      <td>把注意力组成一个完整模型</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>07</td>
+      <td>从空文件训练会续写的 GPT</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>08</td>
+      <td>准备没有泄漏的语料</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>09</td>
+      <td>第一次真实文本预训练</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>10</td>
+      <td>训练中断后能继续吗</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>11</td>
+      <td>区分训练改进与解码变化</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>12</td>
+      <td>独立复现和交付</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2>第一课小测记录</h2>
+      <p>在学习包根目录运行 <code>python3 lab/quiz01.py</code>，完成三题后，程序会在此处追加记录。可反复练习。</p>
+            </div>
+            <nav class="ai-pager" aria-label="继续学习"><a href="#ai-weeks">← 周计划</a><a href="#ai-notes">实验记录 →</a></nav>
+          </div>
+          <aside class="ai-rail" aria-label="阅读索引"><nav class="ai-other" aria-label="学习资料"><a href="#ai-lesson-01">第一课</a><a href="#ai-guide">入门讲义</a><a href="#ai-papers">16 篇论文</a><a href="#ai-glossary">关键词自测</a><a href="#ai-notes">实验记录</a><a href="https://raw.githubusercontent.com/qianhaoq/qianhao-ai-site/main/course/chinese-gpt.zip">下载学习包 ↓</a></nav></aside>
+        </div>
+      </article>
     </main>
 
     <footer class="site-foot">
@@ -606,6 +2731,7 @@ Spectre · Core · 12/15/9 · loss
         </div>
 
         <nav class="foot-links" aria-label="页脚导航">
+          <a href="#ai-plan">AI 学习计划</a>
           <a href="https://dota2.ai" lang="en">Dota2.ai</a>
           <a href="https://chromewebstore.google.com/detail/lmdbhjngjhlgbpmbjfffegjalchblpke">千浩翻译</a>
           <a href="https://pinhaoyun.com">拼好运 · 好运贴</a>
@@ -629,6 +2755,7 @@ Spectre · Core · 12/15/9 · loss
             </span>
             <span>© 2026 钱浩 · 上海 · qianhao.ai</span>
           </span>
+          <a class="foot-up ai-back" href="#ai-plan">回到课程首页 ↑</a>
           <a class="foot-up" href="#top">回到顶部<span class="swap" data-dir="up" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 11V3M3.5 6.5L7 3L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M7 11V3M3.5 6.5L7 3L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
       </div>
