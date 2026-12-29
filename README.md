@@ -2,7 +2,7 @@
 
 钱浩（Qian Hao）的个人主页，线上地址 <https://qianhao.ai/>。
 
-这是一个单页静态网站，介绍本人，并列出在做的项目、开源工具和写作入口。整个站只有手写的 HTML 和 CSS：
+这是一个单页静态网站，介绍本人，并列出在做的项目、开源工具、AI 学习计划和写作入口。整个站只有手写的 HTML 和 CSS：
 
 - 没有构建步骤，仓库里的文件就是线上的文件；
 - 没有 JavaScript，也不加载外部字体、图片或第三方服务；
@@ -27,6 +27,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 | `styles.css` | 全部样式。颜色写在文件开头的 `:root` 变量中，深色模式在紧跟其后的 `prefers-color-scheme: dark` 里 |
 | `index.md` | 首页的 Markdown 版，给 AI 和脚本读；首页内容变了要同步改这里 |
 | `robots.txt`、`sitemap.xml` | 给搜索引擎用，指向 `https://qianhao.ai/` |
+| `course/` | 在 GitHub 提供的学习资料、Python 练习、PDF 和 ZIP，不参与网页运行或服务器发布 |
 | `deploy/` | nginx 和 Caddy 的配置**示例**，不会被自动使用，服务器上的实际配置以服务器为准 |
 | `AGENTS.md`、`CLAUDE.md` | 给 AI 编码代理的协作约定 |
 
@@ -38,6 +39,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 - **首屏大标题 + 纯 CSS A2UI 交互工作台**（`.hero` / `#workbench`）：无需 JavaScript，直接点击切换 `Dota2.ai`、`千浩翻译`、`拼好运`、`DevFlow 周刊` 四个原生 Surface，并可在「原生 Surface」与「A2UI 协议（v1.0 声明式 JSON）」之间实时切换，内嵌可展开 `<details>` 证据抽屉。
 - **公开产品 · 非对称 Bento 展台**（`#works`）：12 栏深墨 Dota2.ai 终端展台（带扫光动效）、7:5 千浩翻译与拼好运撕页折角动效卡、12 栏求职聚合横向滚动条。
 - **开源与实验**（`#tools`）：桌面端左侧吸顶栏带纯 CSS 分类筛选器（全部 / 开源工具 / 近期实验），右侧列表带朱红磁吸指示条与悬停滑移；含 `DuoRead` 隐私与支持页。
+- **AI 学习计划**（`#ai-plan`）含 12 周计划、第一课、讲义、论文、关键词、实验及记录表。通过片段链接直接访问每周和每篇论文，如 [第 5 周](https://qianhao.ai/#ai-week-05) 和 [Transformer](https://qianhao.ai/#ai-paper-04)。
 - **周刊与写作**（`#writing`）：通栏浅灰阅读带，按日期列排布 `AI DevFlow Weekly` 最近 3 期与博客首文。
 - **深墨页脚**（`.site-foot`）：GitHub 交流主入口、扁平导航链接、朱红印章版权与返回顶部。
 
@@ -46,6 +48,12 @@ python3 -m http.server 8080 --bind 127.0.0.1
 ## 怎么改内容
 
 **原则：文案只取自公开来源**，比如公开仓库的 README 和已经上线的网站。不写未经确认的履历或数据，不展示私有仓库的细节。
+
+### 更新 AI 学习资料
+
+课程正文在 `index.html`，使用 `:target` 和 `:has()` 选择阅读内容。演示使用原生单选按钮切换实测数据。`course/lab/next_token.py` 可在本地复现三组演示。页面提供 GitHub 下载链接，课程资料不会由 nginx 在 `/course/` 下提供。
+
+修改进度表时保留空白模板。更新周计划、讲义或练习时，同步修改网页、`index.md` 中的课程索引和 `course/` 下对应文件。在干净的副本中仅将 `course/` 内的 8 个 Markdown 文件和 5 个 Python 文件打包进 `chinese-gpt.zip` 的 `chinese-gpt/` 目录，排除缓存和个人记录。`llm-guide.pdf` 单独提供。在课程页检查切换主语、训练步数、生成步数、论文跳转和小测答案的展开。更改样式后按 `styles.css` 的 SHA-256 更新首页样式版本。
 
 ### 改文字或链接
 
